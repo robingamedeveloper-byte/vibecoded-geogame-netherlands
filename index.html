@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>MapTap NL</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+
+<header id="bar" class="hidden">
+  <div class="round"><span id="roundNo">1</span>/5 <span id="mult" class="mult">×1</span></div>
+  <div class="target"><div id="tName">…</div><div id="tHint"></div></div>
+  <div class="total"><span id="total">0</span></div>
+</header>
+
+<button id="confirm" class="primary floating hidden">Tap here</button>
+
+<section id="result" class="card hidden">
+  <div class="pts"><span id="rPts">0</span><small id="rMult"></small></div>
+  <div id="rDist" class="dist"></div>
+  <ul class="checks">
+    <li id="rMun"></li>
+    <li id="rCity"></li>
+  </ul>
+  <div id="rWhere" class="where"></div>
+  <button id="next" class="primary">Next</button>
+</section>
+
+<section id="intro" class="overlay">
+  <div class="card">
+    <h1>MapTap <span class="nl">NL</span></h1>
+    <p id="today" class="muted"></p>
+    <p>Five places in the Netherlands. Tap where you think each one is.</p>
+    <ul class="rules">
+      <li><b>Distance</b> up to <span id="ruleDist"></span> points</li>
+      <li><b>Right municipality</b> +<span id="ruleMun"></span></li>
+      <li><b>Right city or village</b> +<span id="ruleCity"></span></li>
+      <li>Rounds count <span id="ruleMult"></span></li>
+    </ul>
+    <button id="playDaily" class="primary">Play today</button>
+    <button id="playPractice" class="secondary">Practice round</button>
+    <p id="doneNote" class="muted hidden"></p>
+  </div>
+</section>
+
+<section id="end" class="overlay hidden">
+  <div class="card">
+    <h2>Score</h2>
+    <div class="big"><span id="eTotal">0</span><small> / <span id="eMax">1000</span></small></div>
+    <table id="eTable"></table>
+    <button id="share" class="primary">Copy result</button>
+    <button id="again" class="secondary">Practice round</button>
+  </div>
+</section>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/maplibre/maplibre-gl.js"></script>
+<script src="vendor/maplibre/leaflet-maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
