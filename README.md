@@ -4,7 +4,7 @@ A MapTap-style daily geography game for the Netherlands. You get five places a d
 
 Each round is scored on three things:
 
-- **Distance**: up to 80 points, decaying as `80 · e^(−km / 20)`
+- **Distance**: up to 80 points, decaying as `80 · e^(−km / 20)`, or `80 · e^(−km / 3)` for streets and neighbourhoods inside a city
 - **Right municipality (gemeente)**: +10
 - **Right city or village (woonplaats)**: +10
 
@@ -28,8 +28,16 @@ Add an entry to `data/targets.json`:
 
 ```json
 {"name": "Giethoorn", "hint": "Village canals", "lat": 52.74, "lon": 6.0786,
- "woonplaats": "Giethoorn", "gemeente": "Steenwijkerland"}
+ "woonplaats": "Giethoorn", "gemeente": "Steenwijkerland", "kind": "place"}
 ```
+
+`kind` is `place` (landmarks, famous towns), `town`, or `local` (a street, square or neighbourhood inside a city; the hint shows the city and the tighter distance curve applies). A day never contains two targets from the same woonplaats.
+
+For a street or neighbourhood, PDOK's search gives you the coordinates directly:
+
+`https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Rapenburg Leiden&fq=type:weg&fl=straatnaam,woonplaatsnaam,gemeentenaam,centroide_ll`
+
+(use `type:buurt` or `type:wijk` for neighbourhoods).
 
 `woonplaats` and `gemeente` must match PDOK's spelling exactly (for example `'s-Gravenhage`, not "Den Haag"). To check a point, open:
 

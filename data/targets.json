@@ -5,7 +5,8 @@
 "lat": 52.3731,
 "lon": 4.8922,
 "woonplaats": "Amsterdam",
-"gemeente": "Amsterdam"
+"gemeente": "Amsterdam",
+"kind": "place"
 },
 {
 "name": "Rotterdam",
@@ -13,7 +14,8 @@
 "lat": 51.9225,
 "lon": 4.4792,
 "woonplaats": "Rotterdam",
-"gemeente": "Rotterdam"
+"gemeente": "Rotterdam",
+"kind": "place"
 },
 {
 "name": "The Hague",
@@ -21,7 +23,8 @@
 "lat": 52.0797,
 "lon": 4.3133,
 "woonplaats": "'s-Gravenhage",
-"gemeente": "'s-Gravenhage"
+"gemeente": "'s-Gravenhage",
+"kind": "place"
 },
 {
 "name": "Utrecht",
@@ -29,7 +32,8 @@
 "lat": 52.0907,
 "lon": 5.1214,
 "woonplaats": "Utrecht",
-"gemeente": "Utrecht"
+"gemeente": "Utrecht",
+"kind": "place"
 },
 {
 "name": "Eindhoven",
@@ -37,7 +41,8 @@
 "lat": 51.4416,
 "lon": 5.4697,
 "woonplaats": "Eindhoven",
-"gemeente": "Eindhoven"
+"gemeente": "Eindhoven",
+"kind": "place"
 },
 {
 "name": "Groningen",
@@ -45,7 +50,8 @@
 "lat": 53.2194,
 "lon": 6.5683,
 "woonplaats": "Groningen",
-"gemeente": "Groningen"
+"gemeente": "Groningen",
+"kind": "place"
 },
 {
 "name": "Tilburg",
@@ -53,7 +59,8 @@
 "lat": 51.5555,
 "lon": 5.0913,
 "woonplaats": "Tilburg",
-"gemeente": "Tilburg"
+"gemeente": "Tilburg",
+"kind": "place"
 },
 {
 "name": "Almere",
@@ -61,7 +68,8 @@
 "lat": 52.3708,
 "lon": 5.2186,
 "woonplaats": "Almere",
-"gemeente": "Almere"
+"gemeente": "Almere",
+"kind": "place"
 },
 {
 "name": "Breda",
@@ -69,7 +77,8 @@
 "lat": 51.5887,
 "lon": 4.7756,
 "woonplaats": "Breda",
-"gemeente": "Breda"
+"gemeente": "Breda",
+"kind": "place"
 },
 {
 "name": "Nijmegen",
@@ -77,7 +86,8 @@
 "lat": 51.8472,
 "lon": 5.8636,
 "woonplaats": "Nijmegen",
-"gemeente": "Nijmegen"
+"gemeente": "Nijmegen",
+"kind": "place"
 },
 {
 "name": "Leiden",
@@ -85,7 +95,8 @@
 "lat": 52.1585,
 "lon": 4.493,
 "woonplaats": "Leiden",
-"gemeente": "Leiden"
+"gemeente": "Leiden",
+"kind": "place"
 },
 {
 "name": "Maastricht",
@@ -93,7 +104,8 @@
 "lat": 50.8489,
 "lon": 5.6889,
 "woonplaats": "Maastricht",
-"gemeente": "Maastricht"
+"gemeente": "Maastricht",
+"kind": "place"
 },
 {
 "name": "Zwolle",
@@ -101,7 +113,8 @@
 "lat": 52.5125,
 "lon": 6.092,
 "woonplaats": "Zwolle",
-"gemeente": "Zwolle"
+"gemeente": "Zwolle",
+"kind": "place"
 },
 {
 "name": "Arnhem",
@@ -109,7 +122,8 @@
 "lat": 51.9781,
 "lon": 5.9108,
 "woonplaats": "Arnhem",
-"gemeente": "Arnhem"
+"gemeente": "Arnhem",
+"kind": "place"
 },
 {
 "name": "Haarlem",
@@ -117,7 +131,8 @@
 "lat": 52.3812,
 "lon": 4.6366,
 "woonplaats": "Haarlem",
-"gemeente": "Haarlem"
+"gemeente": "Haarlem",
+"kind": "place"
 },
 {
 "name": "Enschede",
@@ -125,7 +140,8 @@
 "lat": 52.219,
 "lon": 6.896,
 "woonplaats": "Enschede",
-"gemeente": "Enschede"
+"gemeente": "Enschede",
+"kind": "place"
 },
 {
 "name": "Leeuwarden",
@@ -133,7 +149,8 @@
 "lat": 53.2036,
 "lon": 5.79,
 "woonplaats": "Leeuwarden",
-"gemeente": "Leeuwarden"
+"gemeente": "Leeuwarden",
+"kind": "place"
 },
 {
 "name": "'s-Hertogenbosch",
@@ -141,7 +158,8 @@
 "lat": 51.6886,
 "lon": 5.3075,
 "woonplaats": "'s-Hertogenbosch",
-"gemeente": "'s-Hertogenbosch"
+"gemeente": "'s-Hertogenbosch",
+"kind": "place"
 },
 {
 "name": "Middelburg",
@@ -149,7 +167,8 @@
 "lat": 51.4997,
 "lon": 3.6125,
 "woonplaats": "Middelburg",
-"gemeente": "Middelburg"
+"gemeente": "Middelburg",
+"kind": "place"
 },
 {
 "name": "Assen",
@@ -157,7 +176,8 @@
 "lat": 52.9928,
 "lon": 6.5622,
 "woonplaats": "Assen",
-"gemeente": "Assen"
+"gemeente": "Assen",
+"kind": "place"
 },
 {
 "name": "Lelystad",
@@ -165,7 +185,8 @@
 "lat": 52.5167,
 "lon": 5.4389,
 "woonplaats": "Lelystad",
-"gemeente": "Lelystad"
+"gemeente": "Lelystad",
+"kind": "place"
 },
 {
 "name": "Delft",
@@ -173,7 +194,8 @@
 "lat": 52.0116,
 "lon": 4.3594,
 "woonplaats": "Delft",
-"gemeente": "Delft"
+"gemeente": "Delft",
+"kind": "place"
 },
 {
 "name": "Gouda",
@@ -181,7 +203,8 @@
 "lat": 52.0117,
 "lon": 4.7108,
 "woonplaats": "Gouda",
-"gemeente": "Gouda"
+"gemeente": "Gouda",
+"kind": "place"
 },
 {
 "name": "Deventer",
@@ -189,7 +212,8 @@
 "lat": 52.2517,
 "lon": 6.16,
 "woonplaats": "Deventer",
-"gemeente": "Deventer"
+"gemeente": "Deventer",
+"kind": "place"
 },
 {
 "name": "Alkmaar",
@@ -197,7 +221,8 @@
 "lat": 52.6325,
 "lon": 4.7489,
 "woonplaats": "Alkmaar",
-"gemeente": "Alkmaar"
+"gemeente": "Alkmaar",
+"kind": "place"
 },
 {
 "name": "Hoorn",
@@ -205,7 +230,8 @@
 "lat": 52.6406,
 "lon": 5.0597,
 "woonplaats": "Hoorn",
-"gemeente": "Hoorn"
+"gemeente": "Hoorn",
+"kind": "place"
 },
 {
 "name": "Enkhuizen",
@@ -213,7 +239,8 @@
 "lat": 52.7019,
 "lon": 5.2939,
 "woonplaats": "Enkhuizen",
-"gemeente": "Enkhuizen"
+"gemeente": "Enkhuizen",
+"kind": "place"
 },
 {
 "name": "Den Helder",
@@ -221,7 +248,8 @@
 "lat": 52.959,
 "lon": 4.759,
 "woonplaats": "Den Helder",
-"gemeente": "Den Helder"
+"gemeente": "Den Helder",
+"kind": "place"
 },
 {
 "name": "Vlissingen",
@@ -229,7 +257,8 @@
 "lat": 51.4425,
 "lon": 3.5725,
 "woonplaats": "Vlissingen",
-"gemeente": "Vlissingen"
+"gemeente": "Vlissingen",
+"kind": "place"
 },
 {
 "name": "Terneuzen",
@@ -237,7 +266,8 @@
 "lat": 51.3358,
 "lon": 3.8278,
 "woonplaats": "Terneuzen",
-"gemeente": "Terneuzen"
+"gemeente": "Terneuzen",
+"kind": "place"
 },
 {
 "name": "Venlo",
@@ -245,7 +275,8 @@
 "lat": 51.37,
 "lon": 6.17,
 "woonplaats": "Venlo",
-"gemeente": "Venlo"
+"gemeente": "Venlo",
+"kind": "place"
 },
 {
 "name": "Roermond",
@@ -253,7 +284,8 @@
 "lat": 51.194,
 "lon": 5.985,
 "woonplaats": "Roermond",
-"gemeente": "Roermond"
+"gemeente": "Roermond",
+"kind": "place"
 },
 {
 "name": "Heerlen",
@@ -261,7 +293,8 @@
 "lat": 50.8882,
 "lon": 5.9795,
 "woonplaats": "Heerlen",
-"gemeente": "Heerlen"
+"gemeente": "Heerlen",
+"kind": "place"
 },
 {
 "name": "Sittard",
@@ -269,7 +302,8 @@
 "lat": 51.0,
 "lon": 5.8687,
 "woonplaats": "Sittard",
-"gemeente": "Sittard-Geleen"
+"gemeente": "Sittard-Geleen",
+"kind": "place"
 },
 {
 "name": "Helmond",
@@ -277,7 +311,8 @@
 "lat": 51.48,
 "lon": 5.656,
 "woonplaats": "Helmond",
-"gemeente": "Helmond"
+"gemeente": "Helmond",
+"kind": "place"
 },
 {
 "name": "Oss",
@@ -285,7 +320,8 @@
 "lat": 51.765,
 "lon": 5.518,
 "woonplaats": "Oss",
-"gemeente": "Oss"
+"gemeente": "Oss",
+"kind": "place"
 },
 {
 "name": "Amersfoort",
@@ -293,7 +329,8 @@
 "lat": 52.1556,
 "lon": 5.3872,
 "woonplaats": "Amersfoort",
-"gemeente": "Amersfoort"
+"gemeente": "Amersfoort",
+"kind": "place"
 },
 {
 "name": "Hilversum",
@@ -301,7 +338,8 @@
 "lat": 52.224,
 "lon": 5.176,
 "woonplaats": "Hilversum",
-"gemeente": "Hilversum"
+"gemeente": "Hilversum",
+"kind": "place"
 },
 {
 "name": "Zaandam",
@@ -309,7 +347,8 @@
 "lat": 52.4381,
 "lon": 4.8264,
 "woonplaats": "Zaandam",
-"gemeente": "Zaanstad"
+"gemeente": "Zaanstad",
+"kind": "place"
 },
 {
 "name": "Dordrecht",
@@ -317,7 +356,8 @@
 "lat": 51.8114,
 "lon": 4.6611,
 "woonplaats": "Dordrecht",
-"gemeente": "Dordrecht"
+"gemeente": "Dordrecht",
+"kind": "place"
 },
 {
 "name": "Emmen",
@@ -325,7 +365,8 @@
 "lat": 52.7858,
 "lon": 6.8975,
 "woonplaats": "Emmen",
-"gemeente": "Emmen"
+"gemeente": "Emmen",
+"kind": "place"
 },
 {
 "name": "Hoogeveen",
@@ -333,7 +374,8 @@
 "lat": 52.7233,
 "lon": 6.4764,
 "woonplaats": "Hoogeveen",
-"gemeente": "Hoogeveen"
+"gemeente": "Hoogeveen",
+"kind": "place"
 },
 {
 "name": "Meppel",
@@ -341,7 +383,8 @@
 "lat": 52.6956,
 "lon": 6.1944,
 "woonplaats": "Meppel",
-"gemeente": "Meppel"
+"gemeente": "Meppel",
+"kind": "place"
 },
 {
 "name": "Kampen",
@@ -349,7 +392,8 @@
 "lat": 52.555,
 "lon": 5.918,
 "woonplaats": "Kampen",
-"gemeente": "Kampen"
+"gemeente": "Kampen",
+"kind": "place"
 },
 {
 "name": "Harderwijk",
@@ -357,7 +401,8 @@
 "lat": 52.3417,
 "lon": 5.6206,
 "woonplaats": "Harderwijk",
-"gemeente": "Harderwijk"
+"gemeente": "Harderwijk",
+"kind": "place"
 },
 {
 "name": "Zutphen",
@@ -365,7 +410,8 @@
 "lat": 52.1394,
 "lon": 6.195,
 "woonplaats": "Zutphen",
-"gemeente": "Zutphen"
+"gemeente": "Zutphen",
+"kind": "place"
 },
 {
 "name": "Doetinchem",
@@ -373,7 +419,8 @@
 "lat": 51.965,
 "lon": 6.2886,
 "woonplaats": "Doetinchem",
-"gemeente": "Doetinchem"
+"gemeente": "Doetinchem",
+"kind": "place"
 },
 {
 "name": "Winterswijk",
@@ -381,7 +428,8 @@
 "lat": 51.9725,
 "lon": 6.7194,
 "woonplaats": "Winterswijk",
-"gemeente": "Winterswijk"
+"gemeente": "Winterswijk",
+"kind": "place"
 },
 {
 "name": "Almelo",
@@ -389,7 +437,8 @@
 "lat": 52.3567,
 "lon": 6.6625,
 "woonplaats": "Almelo",
-"gemeente": "Almelo"
+"gemeente": "Almelo",
+"kind": "place"
 },
 {
 "name": "Hengelo",
@@ -397,7 +446,8 @@
 "lat": 52.2658,
 "lon": 6.7931,
 "woonplaats": "Hengelo",
-"gemeente": "Hengelo (O)"
+"gemeente": "Hengelo (O)",
+"kind": "place"
 },
 {
 "name": "Sneek",
@@ -405,7 +455,8 @@
 "lat": 53.0311,
 "lon": 5.6608,
 "woonplaats": "Sneek",
-"gemeente": "Súdwest-Fryslân"
+"gemeente": "Súdwest-Fryslân",
+"kind": "place"
 },
 {
 "name": "Harlingen",
@@ -413,7 +464,8 @@
 "lat": 53.1745,
 "lon": 5.417,
 "woonplaats": "Harlingen",
-"gemeente": "Harlingen"
+"gemeente": "Harlingen",
+"kind": "place"
 },
 {
 "name": "Franeker",
@@ -421,7 +473,8 @@
 "lat": 53.1873,
 "lon": 5.5433,
 "woonplaats": "Franeker",
-"gemeente": "Waadhoeke"
+"gemeente": "Waadhoeke",
+"kind": "place"
 },
 {
 "name": "Dokkum",
@@ -429,7 +482,8 @@
 "lat": 53.3253,
 "lon": 5.9989,
 "woonplaats": "Dokkum",
-"gemeente": "Noardeast-Fryslân"
+"gemeente": "Noardeast-Fryslân",
+"kind": "place"
 },
 {
 "name": "Heerenveen",
@@ -437,7 +491,8 @@
 "lat": 52.9596,
 "lon": 5.9195,
 "woonplaats": "Heerenveen",
-"gemeente": "Heerenveen"
+"gemeente": "Heerenveen",
+"kind": "place"
 },
 {
 "name": "Drachten",
@@ -445,7 +500,8 @@
 "lat": 53.1072,
 "lon": 6.0989,
 "woonplaats": "Drachten",
-"gemeente": "Smallingerland"
+"gemeente": "Smallingerland",
+"kind": "place"
 },
 {
 "name": "Delfzijl",
@@ -453,7 +509,8 @@
 "lat": 53.3317,
 "lon": 6.9189,
 "woonplaats": "Delfzijl",
-"gemeente": "Eemsdelta"
+"gemeente": "Eemsdelta",
+"kind": "place"
 },
 {
 "name": "Veendam",
@@ -461,7 +518,8 @@
 "lat": 53.1067,
 "lon": 6.8792,
 "woonplaats": "Veendam",
-"gemeente": "Veendam"
+"gemeente": "Veendam",
+"kind": "place"
 },
 {
 "name": "Winschoten",
@@ -469,7 +527,8 @@
 "lat": 53.1442,
 "lon": 7.0347,
 "woonplaats": "Winschoten",
-"gemeente": "Oldambt"
+"gemeente": "Oldambt",
+"kind": "place"
 },
 {
 "name": "Bergen op Zoom",
@@ -477,7 +536,8 @@
 "lat": 51.4947,
 "lon": 4.2917,
 "woonplaats": "Bergen op Zoom",
-"gemeente": "Bergen op Zoom"
+"gemeente": "Bergen op Zoom",
+"kind": "place"
 },
 {
 "name": "Roosendaal",
@@ -485,7 +545,8 @@
 "lat": 51.5308,
 "lon": 4.4653,
 "woonplaats": "Roosendaal",
-"gemeente": "Roosendaal"
+"gemeente": "Roosendaal",
+"kind": "place"
 },
 {
 "name": "Goes",
@@ -493,7 +554,8 @@
 "lat": 51.5044,
 "lon": 3.8889,
 "woonplaats": "Goes",
-"gemeente": "Goes"
+"gemeente": "Goes",
+"kind": "place"
 },
 {
 "name": "Zierikzee",
@@ -501,7 +563,8 @@
 "lat": 51.6497,
 "lon": 3.9175,
 "woonplaats": "Zierikzee",
-"gemeente": "Schouwen-Duiveland"
+"gemeente": "Schouwen-Duiveland",
+"kind": "place"
 },
 {
 "name": "Hulst",
@@ -509,7 +572,8 @@
 "lat": 51.28,
 "lon": 4.0528,
 "woonplaats": "Hulst",
-"gemeente": "Hulst"
+"gemeente": "Hulst",
+"kind": "place"
 },
 {
 "name": "Gorinchem",
@@ -517,7 +581,8 @@
 "lat": 51.8306,
 "lon": 4.9744,
 "woonplaats": "Gorinchem",
-"gemeente": "Gorinchem"
+"gemeente": "Gorinchem",
+"kind": "place"
 },
 {
 "name": "Woerden",
@@ -525,7 +590,8 @@
 "lat": 52.0853,
 "lon": 4.8836,
 "woonplaats": "Woerden",
-"gemeente": "Woerden"
+"gemeente": "Woerden",
+"kind": "place"
 },
 {
 "name": "Tiel",
@@ -533,7 +599,8 @@
 "lat": 51.8867,
 "lon": 5.4292,
 "woonplaats": "Tiel",
-"gemeente": "Tiel"
+"gemeente": "Tiel",
+"kind": "place"
 },
 {
 "name": "Culemborg",
@@ -541,7 +608,8 @@
 "lat": 51.955,
 "lon": 5.2278,
 "woonplaats": "Culemborg",
-"gemeente": "Culemborg"
+"gemeente": "Culemborg",
+"kind": "place"
 },
 {
 "name": "Wageningen",
@@ -549,7 +617,8 @@
 "lat": 51.9692,
 "lon": 5.6654,
 "woonplaats": "Wageningen",
-"gemeente": "Wageningen"
+"gemeente": "Wageningen",
+"kind": "place"
 },
 {
 "name": "Ede",
@@ -557,7 +626,8 @@
 "lat": 52.0402,
 "lon": 5.6649,
 "woonplaats": "Ede",
-"gemeente": "Ede"
+"gemeente": "Ede",
+"kind": "place"
 },
 {
 "name": "Venray",
@@ -565,7 +635,8 @@
 "lat": 51.5258,
 "lon": 5.9747,
 "woonplaats": "Venray",
-"gemeente": "Venray"
+"gemeente": "Venray",
+"kind": "place"
 },
 {
 "name": "Weert",
@@ -573,7 +644,8 @@
 "lat": 51.2517,
 "lon": 5.7069,
 "woonplaats": "Weert",
-"gemeente": "Weert"
+"gemeente": "Weert",
+"kind": "place"
 },
 {
 "name": "Valkenburg",
@@ -581,7 +653,8 @@
 "lat": 50.865,
 "lon": 5.8317,
 "woonplaats": "Valkenburg",
-"gemeente": "Valkenburg aan de Geul"
+"gemeente": "Valkenburg aan de Geul",
+"kind": "place"
 },
 {
 "name": "Vaals",
@@ -589,7 +662,8 @@
 "lat": 50.7548,
 "lon": 6.0207,
 "woonplaats": "Vaals",
-"gemeente": "Vaals"
+"gemeente": "Vaals",
+"kind": "place"
 },
 {
 "name": "Giethoorn",
@@ -597,7 +671,8 @@
 "lat": 52.74,
 "lon": 6.0786,
 "woonplaats": "Giethoorn",
-"gemeente": "Steenwijkerland"
+"gemeente": "Steenwijkerland",
+"kind": "place"
 },
 {
 "name": "Volendam",
@@ -605,7 +680,8 @@
 "lat": 52.495,
 "lon": 5.07,
 "woonplaats": "Volendam",
-"gemeente": "Edam-Volendam"
+"gemeente": "Edam-Volendam",
+"kind": "place"
 },
 {
 "name": "Marken",
@@ -613,7 +689,8 @@
 "lat": 52.4588,
 "lon": 5.1033,
 "woonplaats": "Marken",
-"gemeente": "Waterland"
+"gemeente": "Waterland",
+"kind": "place"
 },
 {
 "name": "Edam",
@@ -621,7 +698,8 @@
 "lat": 52.5133,
 "lon": 5.0486,
 "woonplaats": "Edam",
-"gemeente": "Edam-Volendam"
+"gemeente": "Edam-Volendam",
+"kind": "place"
 },
 {
 "name": "Urk",
@@ -629,7 +707,8 @@
 "lat": 52.6625,
 "lon": 5.6017,
 "woonplaats": "Urk",
-"gemeente": "Urk"
+"gemeente": "Urk",
+"kind": "place"
 },
 {
 "name": "Bourtange",
@@ -637,7 +716,8 @@
 "lat": 53.0067,
 "lon": 7.1914,
 "woonplaats": "Bourtange",
-"gemeente": "Westerwolde"
+"gemeente": "Westerwolde",
+"kind": "place"
 },
 {
 "name": "Thorn",
@@ -645,7 +725,8 @@
 "lat": 51.1617,
 "lon": 5.8417,
 "woonplaats": "Thorn",
-"gemeente": "Maasgouw"
+"gemeente": "Maasgouw",
+"kind": "place"
 },
 {
 "name": "Heusden",
@@ -653,7 +734,8 @@
 "lat": 51.7344,
 "lon": 5.1386,
 "woonplaats": "Heusden",
-"gemeente": "Heusden"
+"gemeente": "Heusden",
+"kind": "place"
 },
 {
 "name": "Naarden",
@@ -661,7 +743,8 @@
 "lat": 52.2953,
 "lon": 5.1625,
 "woonplaats": "Naarden",
-"gemeente": "Gooise Meren"
+"gemeente": "Gooise Meren",
+"kind": "place"
 },
 {
 "name": "Muiderslot",
@@ -669,7 +752,8 @@
 "lat": 52.3343,
 "lon": 5.0715,
 "woonplaats": "Muiden",
-"gemeente": "Gooise Meren"
+"gemeente": "Gooise Meren",
+"kind": "place"
 },
 {
 "name": "Elburg",
@@ -677,7 +761,8 @@
 "lat": 52.4467,
 "lon": 5.8336,
 "woonplaats": "Elburg",
-"gemeente": "Elburg"
+"gemeente": "Elburg",
+"kind": "place"
 },
 {
 "name": "Hindeloopen",
@@ -685,7 +770,8 @@
 "lat": 52.942,
 "lon": 5.401,
 "woonplaats": "Hindeloopen",
-"gemeente": "Súdwest-Fryslân"
+"gemeente": "Súdwest-Fryslân",
+"kind": "place"
 },
 {
 "name": "Sluis",
@@ -693,7 +779,8 @@
 "lat": 51.3083,
 "lon": 3.3864,
 "woonplaats": "Sluis",
-"gemeente": "Sluis"
+"gemeente": "Sluis",
+"kind": "place"
 },
 {
 "name": "Veere",
@@ -701,7 +788,8 @@
 "lat": 51.5483,
 "lon": 3.6667,
 "woonplaats": "Veere",
-"gemeente": "Veere"
+"gemeente": "Veere",
+"kind": "place"
 },
 {
 "name": "Domburg",
@@ -709,7 +797,8 @@
 "lat": 51.5633,
 "lon": 3.4967,
 "woonplaats": "Domburg",
-"gemeente": "Veere"
+"gemeente": "Veere",
+"kind": "place"
 },
 {
 "name": "Zandvoort",
@@ -717,7 +806,8 @@
 "lat": 52.3713,
 "lon": 4.5331,
 "woonplaats": "Zandvoort",
-"gemeente": "Zandvoort"
+"gemeente": "Zandvoort",
+"kind": "place"
 },
 {
 "name": "Noordwijk",
@@ -725,7 +815,8 @@
 "lat": 52.24,
 "lon": 4.4467,
 "woonplaats": "Noordwijk",
-"gemeente": "Noordwijk"
+"gemeente": "Noordwijk",
+"kind": "place"
 },
 {
 "name": "Katwijk",
@@ -733,7 +824,8 @@
 "lat": 52.2033,
 "lon": 4.4,
 "woonplaats": "Katwijk",
-"gemeente": "Katwijk"
+"gemeente": "Katwijk",
+"kind": "place"
 },
 {
 "name": "Scheveningen",
@@ -741,7 +833,8 @@
 "lat": 52.1155,
 "lon": 4.278,
 "woonplaats": "'s-Gravenhage",
-"gemeente": "'s-Gravenhage"
+"gemeente": "'s-Gravenhage",
+"kind": "place"
 },
 {
 "name": "Den Burg",
@@ -749,7 +842,8 @@
 "lat": 53.0544,
 "lon": 4.7972,
 "woonplaats": "Den Burg",
-"gemeente": "Texel"
+"gemeente": "Texel",
+"kind": "place"
 },
 {
 "name": "West-Terschelling",
@@ -757,7 +851,8 @@
 "lat": 53.3603,
 "lon": 5.2161,
 "woonplaats": "West-Terschelling",
-"gemeente": "Terschelling"
+"gemeente": "Terschelling",
+"kind": "place"
 },
 {
 "name": "Nes",
@@ -765,7 +860,8 @@
 "lat": 53.445,
 "lon": 5.7744,
 "woonplaats": "Nes",
-"gemeente": "Ameland"
+"gemeente": "Ameland",
+"kind": "place"
 },
 {
 "name": "Schiermonnikoog",
@@ -773,7 +869,8 @@
 "lat": 53.48,
 "lon": 6.16,
 "woonplaats": "Schiermonnikoog",
-"gemeente": "Schiermonnikoog"
+"gemeente": "Schiermonnikoog",
+"kind": "place"
 },
 {
 "name": "Oost-Vlieland",
@@ -781,7 +878,8 @@
 "lat": 53.2964,
 "lon": 5.07,
 "woonplaats": "Vlieland",
-"gemeente": "Vlieland"
+"gemeente": "Vlieland",
+"kind": "place"
 },
 {
 "name": "Lemmer",
@@ -789,7 +887,8 @@
 "lat": 52.852,
 "lon": 5.696,
 "woonplaats": "Lemmer",
-"gemeente": "De Fryske Marren"
+"gemeente": "De Fryske Marren",
+"kind": "place"
 },
 {
 "name": "Hattem",
@@ -797,7 +896,8 @@
 "lat": 52.475,
 "lon": 6.0628,
 "woonplaats": "Hattem",
-"gemeente": "Hattem"
+"gemeente": "Hattem",
+"kind": "place"
 },
 {
 "name": "Bronkhorst",
@@ -805,7 +905,8 @@
 "lat": 52.0831,
 "lon": 6.1938,
 "woonplaats": "Bronkhorst",
-"gemeente": "Bronckhorst"
+"gemeente": "Bronckhorst",
+"kind": "place"
 },
 {
 "name": "Oudewater",
@@ -813,7 +914,8 @@
 "lat": 52.025,
 "lon": 4.8681,
 "woonplaats": "Oudewater",
-"gemeente": "Oudewater"
+"gemeente": "Oudewater",
+"kind": "place"
 },
 {
 "name": "Schoonhoven",
@@ -821,7 +923,8 @@
 "lat": 51.9475,
 "lon": 4.8486,
 "woonplaats": "Schoonhoven",
-"gemeente": "Krimpenerwaard"
+"gemeente": "Krimpenerwaard",
+"kind": "place"
 },
 {
 "name": "Medemblik",
@@ -829,7 +932,8 @@
 "lat": 52.7717,
 "lon": 5.1061,
 "woonplaats": "Medemblik",
-"gemeente": "Medemblik"
+"gemeente": "Medemblik",
+"kind": "place"
 },
 {
 "name": "Monnickendam",
@@ -837,7 +941,8 @@
 "lat": 52.4583,
 "lon": 5.0375,
 "woonplaats": "Monnickendam",
-"gemeente": "Waterland"
+"gemeente": "Waterland",
+"kind": "place"
 },
 {
 "name": "Appingedam",
@@ -845,7 +950,8 @@
 "lat": 53.3217,
 "lon": 6.8583,
 "woonplaats": "Appingedam",
-"gemeente": "Eemsdelta"
+"gemeente": "Eemsdelta",
+"kind": "place"
 },
 {
 "name": "Pieterburen",
@@ -853,7 +959,8 @@
 "lat": 53.4,
 "lon": 6.45,
 "woonplaats": "Pieterburen",
-"gemeente": "Het Hogeland"
+"gemeente": "Het Hogeland",
+"kind": "place"
 },
 {
 "name": "Lauwersoog",
@@ -861,7 +968,8 @@
 "lat": 53.405,
 "lon": 6.215,
 "woonplaats": "Lauwersoog",
-"gemeente": "Het Hogeland"
+"gemeente": "Het Hogeland",
+"kind": "place"
 },
 {
 "name": "Den Oever",
@@ -869,7 +977,8 @@
 "lat": 52.9325,
 "lon": 5.03,
 "woonplaats": "Den Oever",
-"gemeente": "Hollands Kroon"
+"gemeente": "Hollands Kroon",
+"kind": "place"
 },
 {
 "name": "Westkapelle",
@@ -877,7 +986,8 @@
 "lat": 51.53,
 "lon": 3.44,
 "woonplaats": "Westkapelle",
-"gemeente": "Veere"
+"gemeente": "Veere",
+"kind": "place"
 },
 {
 "name": "Ootmarsum",
@@ -885,7 +995,8 @@
 "lat": 52.4083,
 "lon": 6.9,
 "woonplaats": "Ootmarsum",
-"gemeente": "Dinkelland"
+"gemeente": "Dinkelland",
+"kind": "place"
 },
 {
 "name": "Orvelte",
@@ -893,7 +1004,8 @@
 "lat": 52.845,
 "lon": 6.655,
 "woonplaats": "Orvelte",
-"gemeente": "Midden-Drenthe"
+"gemeente": "Midden-Drenthe",
+"kind": "place"
 },
 {
 "name": "Kinderdijk",
@@ -901,7 +1013,8 @@
 "lat": 51.8853,
 "lon": 4.64,
 "woonplaats": "Kinderdijk",
-"gemeente": "Molenlanden"
+"gemeente": "Molenlanden",
+"kind": "place"
 },
 {
 "name": "Zaanse Schans",
@@ -909,7 +1022,8 @@
 "lat": 52.474,
 "lon": 4.818,
 "woonplaats": "Zaandam",
-"gemeente": "Zaanstad"
+"gemeente": "Zaanstad",
+"kind": "place"
 },
 {
 "name": "Keukenhof",
@@ -917,7 +1031,8 @@
 "lat": 52.2697,
 "lon": 4.5464,
 "woonplaats": "Lisse",
-"gemeente": "Lisse"
+"gemeente": "Lisse",
+"kind": "place"
 },
 {
 "name": "Kröller-Müller Museum",
@@ -925,7 +1040,8 @@
 "lat": 52.095,
 "lon": 5.817,
 "woonplaats": "Otterlo",
-"gemeente": "Ede"
+"gemeente": "Ede",
+"kind": "place"
 },
 {
 "name": "Paleis Het Loo",
@@ -933,7 +1049,8 @@
 "lat": 52.234,
 "lon": 5.945,
 "woonplaats": "Apeldoorn",
-"gemeente": "Apeldoorn"
+"gemeente": "Apeldoorn",
+"kind": "place"
 },
 {
 "name": "Neeltje Jans",
@@ -941,7 +1058,8 @@
 "lat": 51.6383,
 "lon": 3.7072,
 "woonplaats": "Vrouwenpolder",
-"gemeente": "Veere"
+"gemeente": "Veere",
+"kind": "place"
 },
 {
 "name": "Maeslantkering",
@@ -949,7 +1067,8 @@
 "lat": 51.955,
 "lon": 4.165,
 "woonplaats": "Hoek van Holland",
-"gemeente": "Rotterdam"
+"gemeente": "Rotterdam",
+"kind": "place"
 },
 {
 "name": "Efteling",
@@ -957,7 +1076,8 @@
 "lat": 51.65,
 "lon": 5.048,
 "woonplaats": "Kaatsheuvel",
-"gemeente": "Loon op Zand"
+"gemeente": "Loon op Zand",
+"kind": "place"
 },
 {
 "name": "Euromast",
@@ -965,7 +1085,8 @@
 "lat": 51.9054,
 "lon": 4.4666,
 "woonplaats": "Rotterdam",
-"gemeente": "Rotterdam"
+"gemeente": "Rotterdam",
+"kind": "place"
 },
 {
 "name": "Erasmusbrug",
@@ -973,7 +1094,8 @@
 "lat": 51.9093,
 "lon": 4.4868,
 "woonplaats": "Rotterdam",
-"gemeente": "Rotterdam"
+"gemeente": "Rotterdam",
+"kind": "place"
 },
 {
 "name": "Rijksmuseum",
@@ -981,7 +1103,8 @@
 "lat": 52.36,
 "lon": 4.8852,
 "woonplaats": "Amsterdam",
-"gemeente": "Amsterdam"
+"gemeente": "Amsterdam",
+"kind": "place"
 },
 {
 "name": "Peace Palace",
@@ -989,7 +1112,8 @@
 "lat": 52.0865,
 "lon": 4.2955,
 "woonplaats": "'s-Gravenhage",
-"gemeente": "'s-Gravenhage"
+"gemeente": "'s-Gravenhage",
+"kind": "place"
 },
 {
 "name": "Schiphol",
@@ -997,7 +1121,8 @@
 "lat": 52.3105,
 "lon": 4.7683,
 "woonplaats": "Schiphol",
-"gemeente": "Haarlemmermeer"
+"gemeente": "Haarlemmermeer",
+"kind": "place"
 },
 {
 "name": "Philips Stadion",
@@ -1005,7 +1130,8 @@
 "lat": 51.4417,
 "lon": 5.4675,
 "woonplaats": "Eindhoven",
-"gemeente": "Eindhoven"
+"gemeente": "Eindhoven",
+"kind": "place"
 },
 {
 "name": "Johan Cruijff ArenA",
@@ -1013,7 +1139,8 @@
 "lat": 52.3144,
 "lon": 4.9419,
 "woonplaats": "Amsterdam",
-"gemeente": "Amsterdam"
+"gemeente": "Amsterdam",
+"kind": "place"
 },
 {
 "name": "Kasteel De Haar",
@@ -1021,7 +1148,8 @@
 "lat": 52.1214,
 "lon": 4.9861,
 "woonplaats": "Haarzuilens",
-"gemeente": "Utrecht"
+"gemeente": "Utrecht",
+"kind": "place"
 },
 {
 "name": "Dwingeloo Radio Telescope",
@@ -1029,7 +1157,8 @@
 "lat": 52.8125,
 "lon": 6.396,
 "woonplaats": "Dwingeloo",
-"gemeente": "Westerveld"
+"gemeente": "Westerveld",
+"kind": "place"
 },
 {
 "name": "Hunebedcentrum",
@@ -1037,7 +1166,8 @@
 "lat": 52.92,
 "lon": 6.793,
 "woonplaats": "Borger",
-"gemeente": "Borger-Odoorn"
+"gemeente": "Borger-Odoorn",
+"kind": "place"
 },
 {
 "name": "Markthal",
@@ -1045,7 +1175,8 @@
 "lat": 51.92,
 "lon": 4.4867,
 "woonplaats": "Rotterdam",
-"gemeente": "Rotterdam"
+"gemeente": "Rotterdam",
+"kind": "place"
 },
 {
 "name": "Madurodam",
@@ -1053,7 +1184,8 @@
 "lat": 52.0994,
 "lon": 4.2997,
 "woonplaats": "'s-Gravenhage",
-"gemeente": "'s-Gravenhage"
+"gemeente": "'s-Gravenhage",
+"kind": "place"
 },
 {
 "name": "Lange Jaap",
@@ -1061,7 +1193,8 @@
 "lat": 52.9608,
 "lon": 4.7273,
 "woonplaats": "Den Helder",
-"gemeente": "Den Helder"
+"gemeente": "Den Helder",
+"kind": "place"
 },
 {
 "name": "Evoluon",
@@ -1069,7 +1202,8 @@
 "lat": 51.4433,
 "lon": 5.4467,
 "woonplaats": "Eindhoven",
-"gemeente": "Eindhoven"
+"gemeente": "Eindhoven",
+"kind": "place"
 },
 {
 "name": "Apenheul",
@@ -1077,7 +1211,8 @@
 "lat": 52.214,
 "lon": 5.922,
 "woonplaats": "Apeldoorn",
-"gemeente": "Apeldoorn"
+"gemeente": "Apeldoorn",
+"kind": "place"
 },
 {
 "name": "Burgers' Zoo",
@@ -1085,7 +1220,8 @@
 "lat": 52.0055,
 "lon": 5.901,
 "woonplaats": "Arnhem",
-"gemeente": "Arnhem"
+"gemeente": "Arnhem",
+"kind": "place"
 },
 {
 "name": "Wadden Sea ferry, Holwerd",
@@ -1093,7 +1229,8 @@
 "lat": 53.397,
 "lon": 5.88,
 "woonplaats": "Holwert",
-"gemeente": "Noardeast-Fryslân"
+"gemeente": "Noardeast-Fryslân",
+"kind": "place"
 },
 {
 "name": "Oranjewoud",
@@ -1101,7 +1238,8 @@
 "lat": 52.95,
 "lon": 5.95,
 "woonplaats": "Oranjewoud",
-"gemeente": "Heerenveen"
+"gemeente": "Heerenveen",
+"kind": "place"
 },
 {
 "name": "Slot Loevestein",
@@ -1109,7 +1247,8 @@
 "lat": 51.8167,
 "lon": 5.0217,
 "woonplaats": "Poederoijen",
-"gemeente": "Zaltbommel"
+"gemeente": "Zaltbommel",
+"kind": "place"
 },
 {
 "name": "Amerongen",
@@ -1117,7 +1256,8 @@
 "lat": 52.004,
 "lon": 5.459,
 "woonplaats": "Amerongen",
-"gemeente": "Utrechtse Heuvelrug"
+"gemeente": "Utrechtse Heuvelrug",
+"kind": "place"
 },
 {
 "name": "Zaltbommel",
@@ -1125,7 +1265,8 @@
 "lat": 51.81,
 "lon": 5.249,
 "woonplaats": "Zaltbommel",
-"gemeente": "Zaltbommel"
+"gemeente": "Zaltbommel",
+"kind": "place"
 },
 {
 "name": "Brielle",
@@ -1133,7 +1274,8 @@
 "lat": 51.902,
 "lon": 4.162,
 "woonplaats": "Brielle",
-"gemeente": "Voorne aan Zee"
+"gemeente": "Voorne aan Zee",
+"kind": "place"
 },
 {
 "name": "Willemstad",
@@ -1141,7 +1283,8 @@
 "lat": 51.694,
 "lon": 4.438,
 "woonplaats": "Willemstad",
-"gemeente": "Moerdijk"
+"gemeente": "Moerdijk",
+"kind": "place"
 },
 {
 "name": "Grou",
@@ -1149,7 +1292,8 @@
 "lat": 53.095,
 "lon": 5.837,
 "woonplaats": "Grou",
-"gemeente": "Leeuwarden"
+"gemeente": "Leeuwarden",
+"kind": "place"
 },
 {
 "name": "Stavoren",
@@ -1157,7 +1301,8 @@
 "lat": 52.884,
 "lon": 5.36,
 "woonplaats": "Stavoren",
-"gemeente": "Súdwest-Fryslân"
+"gemeente": "Súdwest-Fryslân",
+"kind": "place"
 },
 {
 "name": "Hollandse Brug",
@@ -1165,6 +1310,2410 @@
 "lat": 52.329,
 "lon": 5.127,
 "woonplaats": "Muiden",
-"gemeente": "Gooise Meren"
+"gemeente": "Gooise Meren",
+"kind": "place"
+},
+{
+"name": "Zoetermeer",
+"hint": "Zuid-Holland",
+"lat": 52.0575,
+"lon": 4.49306,
+"woonplaats": "Zoetermeer",
+"gemeente": "Zoetermeer",
+"kind": "town"
+},
+{
+"name": "Amstelveen",
+"hint": "Noord-Holland",
+"lat": 52.30083,
+"lon": 4.86389,
+"woonplaats": "Amstelveen",
+"gemeente": "Amstelveen",
+"kind": "town"
+},
+{
+"name": "Purmerend",
+"hint": "Noord-Holland",
+"lat": 52.505,
+"lon": 4.95972,
+"woonplaats": "Purmerend",
+"gemeente": "Purmerend",
+"kind": "town"
+},
+{
+"name": "Hoofddorp",
+"hint": "Noord-Holland",
+"lat": 52.3025,
+"lon": 4.68889,
+"woonplaats": "Hoofddorp",
+"gemeente": "Haarlemmermeer",
+"kind": "town"
+},
+{
+"name": "Nieuwegein",
+"hint": "Utrecht",
+"lat": 52.02917,
+"lon": 5.08056,
+"woonplaats": "Nieuwegein",
+"gemeente": "Nieuwegein",
+"kind": "town"
+},
+{
+"name": "Zeist",
+"hint": "Utrecht",
+"lat": 52.09,
+"lon": 5.23333,
+"woonplaats": "Zeist",
+"gemeente": "Zeist",
+"kind": "town"
+},
+{
+"name": "Veenendaal",
+"hint": "Utrecht",
+"lat": 52.02863,
+"lon": 5.55891,
+"woonplaats": "Veenendaal",
+"gemeente": "Veenendaal",
+"kind": "town"
+},
+{
+"name": "Rijswijk",
+"hint": "Zuid-Holland",
+"lat": 52.03634,
+"lon": 4.32501,
+"woonplaats": "Rijswijk",
+"gemeente": "Rijswijk",
+"kind": "town"
+},
+{
+"name": "Spijkenisse",
+"hint": "Zuid-Holland",
+"lat": 51.845,
+"lon": 4.32917,
+"woonplaats": "Spijkenisse",
+"gemeente": "Nissewaard",
+"kind": "town"
+},
+{
+"name": "Capelle aan den IJssel",
+"hint": "Zuid-Holland",
+"lat": 51.92917,
+"lon": 4.57778,
+"woonplaats": "Capelle aan den IJssel",
+"gemeente": "Capelle aan den IJssel",
+"kind": "town"
+},
+{
+"name": "Vlaardingen",
+"hint": "Zuid-Holland",
+"lat": 51.9125,
+"lon": 4.34167,
+"woonplaats": "Vlaardingen",
+"gemeente": "Vlaardingen",
+"kind": "town"
+},
+{
+"name": "Maassluis",
+"hint": "Zuid-Holland",
+"lat": 51.92333,
+"lon": 4.25,
+"woonplaats": "Maassluis",
+"gemeente": "Maassluis",
+"kind": "town"
+},
+{
+"name": "Alphen aan den Rijn",
+"hint": "Zuid-Holland",
+"lat": 52.12917,
+"lon": 4.65546,
+"woonplaats": "Alphen aan den Rijn",
+"gemeente": "Alphen aan den Rijn",
+"kind": "town"
+},
+{
+"name": "Oegstgeest",
+"hint": "Zuid-Holland",
+"lat": 52.18,
+"lon": 4.46944,
+"woonplaats": "Oegstgeest",
+"gemeente": "Oegstgeest",
+"kind": "town"
+},
+{
+"name": "Wassenaar",
+"hint": "Zuid-Holland",
+"lat": 52.14583,
+"lon": 4.40278,
+"woonplaats": "Wassenaar",
+"gemeente": "Wassenaar",
+"kind": "town"
+},
+{
+"name": "Leiderdorp",
+"hint": "Zuid-Holland",
+"lat": 52.15833,
+"lon": 4.52917,
+"woonplaats": "Leiderdorp",
+"gemeente": "Leiderdorp",
+"kind": "town"
+},
+{
+"name": "Hillegom",
+"hint": "Zuid-Holland",
+"lat": 52.29083,
+"lon": 4.58333,
+"woonplaats": "Hillegom",
+"gemeente": "Hillegom",
+"kind": "town"
+},
+{
+"name": "Sassenheim",
+"hint": "Zuid-Holland",
+"lat": 52.225,
+"lon": 4.52222,
+"woonplaats": "Sassenheim",
+"gemeente": "Teylingen",
+"kind": "town"
+},
+{
+"name": "Voorschoten",
+"hint": "Zuid-Holland",
+"lat": 52.1275,
+"lon": 4.44861,
+"woonplaats": "Voorschoten",
+"gemeente": "Voorschoten",
+"kind": "town"
+},
+{
+"name": "Bodegraven",
+"hint": "Zuid-Holland",
+"lat": 52.0825,
+"lon": 4.75,
+"woonplaats": "Bodegraven",
+"gemeente": "Bodegraven-Reeuwijk",
+"kind": "town"
+},
+{
+"name": "Zwijndrecht",
+"hint": "Zuid-Holland",
+"lat": 51.8175,
+"lon": 4.63333,
+"woonplaats": "Zwijndrecht",
+"gemeente": "Zwijndrecht",
+"kind": "town"
+},
+{
+"name": "Hellevoetsluis",
+"hint": "Zuid-Holland",
+"lat": 51.83333,
+"lon": 4.13333,
+"woonplaats": "Hellevoetsluis",
+"gemeente": "Voorne aan Zee",
+"kind": "town"
+},
+{
+"name": "Sliedrecht",
+"hint": "Zuid-Holland",
+"lat": 51.82083,
+"lon": 4.77639,
+"woonplaats": "Sliedrecht",
+"gemeente": "Sliedrecht",
+"kind": "town"
+},
+{
+"name": "Waddinxveen",
+"hint": "Zuid-Holland",
+"lat": 52.045,
+"lon": 4.65139,
+"woonplaats": "Waddinxveen",
+"gemeente": "Waddinxveen",
+"kind": "town"
+},
+{
+"name": "Papendrecht",
+"hint": "Zuid-Holland",
+"lat": 51.83167,
+"lon": 4.6875,
+"woonplaats": "Papendrecht",
+"gemeente": "Papendrecht",
+"kind": "town"
+},
+{
+"name": "Middelharnis",
+"hint": "Zuid-Holland",
+"lat": 51.7575,
+"lon": 4.16528,
+"woonplaats": "Middelharnis",
+"gemeente": "Goeree-Overflakkee",
+"kind": "town"
+},
+{
+"name": "Barendrecht",
+"hint": "Zuid-Holland",
+"lat": 51.85667,
+"lon": 4.53472,
+"woonplaats": "Barendrecht",
+"gemeente": "Barendrecht",
+"kind": "town"
+},
+{
+"name": "Ridderkerk",
+"hint": "Zuid-Holland",
+"lat": 51.8725,
+"lon": 4.60278,
+"woonplaats": "Ridderkerk",
+"gemeente": "Ridderkerk",
+"kind": "town"
+},
+{
+"name": "Oud-Beijerland",
+"hint": "Zuid-Holland",
+"lat": 51.82417,
+"lon": 4.4125,
+"woonplaats": "Oud-Beijerland",
+"gemeente": "Hoeksche Waard",
+"kind": "town"
+},
+{
+"name": "Heemstede",
+"hint": "Noord-Holland",
+"lat": 52.34992,
+"lon": 4.62301,
+"woonplaats": "Heemstede",
+"gemeente": "Heemstede",
+"kind": "town"
+},
+{
+"name": "Heemskerk",
+"hint": "Noord-Holland",
+"lat": 52.51108,
+"lon": 4.67165,
+"woonplaats": "Heemskerk",
+"gemeente": "Heemskerk",
+"kind": "town"
+},
+{
+"name": "Bergen",
+"hint": "Noord-Holland",
+"lat": 52.66917,
+"lon": 4.70417,
+"woonplaats": "Bergen (NH)",
+"gemeente": "Bergen (NH)",
+"kind": "town"
+},
+{
+"name": "Castricum",
+"hint": "Noord-Holland",
+"lat": 52.54833,
+"lon": 4.66944,
+"woonplaats": "Castricum",
+"gemeente": "Castricum",
+"kind": "town"
+},
+{
+"name": "IJmuiden",
+"hint": "Noord-Holland",
+"lat": 52.4603,
+"lon": 4.61048,
+"woonplaats": "IJmuiden",
+"gemeente": "Velsen",
+"kind": "town"
+},
+{
+"name": "Beverwijk",
+"hint": "Noord-Holland",
+"lat": 52.48333,
+"lon": 4.65694,
+"woonplaats": "Beverwijk",
+"gemeente": "Beverwijk",
+"kind": "town"
+},
+{
+"name": "Egmond aan Zee",
+"hint": "Noord-Holland",
+"lat": 52.6204,
+"lon": 4.62705,
+"woonplaats": "Egmond aan Zee",
+"gemeente": "Bergen (NH)",
+"kind": "town"
+},
+{
+"name": "Schagen",
+"hint": "Noord-Holland",
+"lat": 52.7875,
+"lon": 4.79861,
+"woonplaats": "Schagen",
+"gemeente": "Schagen",
+"kind": "town"
+},
+{
+"name": "Heerhugowaard",
+"hint": "Noord-Holland",
+"lat": 52.67144,
+"lon": 4.84862,
+"woonplaats": "Heerhugowaard",
+"gemeente": "Dijk en Waard",
+"kind": "town"
+},
+{
+"name": "Weesp",
+"hint": "Noord-Holland",
+"lat": 52.3075,
+"lon": 5.04167,
+"woonplaats": "Weesp",
+"gemeente": "Amsterdam",
+"kind": "town"
+},
+{
+"name": "Bussum",
+"hint": "Noord-Holland",
+"lat": 52.27333,
+"lon": 5.16111,
+"woonplaats": "Bussum",
+"gemeente": "Gooise Meren",
+"kind": "town"
+},
+{
+"name": "Huizen",
+"hint": "Noord-Holland",
+"lat": 52.29917,
+"lon": 5.24167,
+"woonplaats": "Huizen",
+"gemeente": "Huizen",
+"kind": "town"
+},
+{
+"name": "Laren",
+"hint": "Noord-Holland",
+"lat": 52.25667,
+"lon": 5.22778,
+"woonplaats": "Laren",
+"gemeente": "Laren",
+"kind": "town"
+},
+{
+"name": "Blaricum",
+"hint": "Noord-Holland",
+"lat": 52.2725,
+"lon": 5.24167,
+"woonplaats": "Blaricum",
+"gemeente": "Blaricum",
+"kind": "town"
+},
+{
+"name": "Soest",
+"hint": "Utrecht",
+"lat": 52.17333,
+"lon": 5.29167,
+"woonplaats": "Soest",
+"gemeente": "Soest",
+"kind": "town"
+},
+{
+"name": "Baarn",
+"hint": "Utrecht",
+"lat": 52.21167,
+"lon": 5.2875,
+"woonplaats": "Baarn",
+"gemeente": "Baarn",
+"kind": "town"
+},
+{
+"name": "Nijkerk",
+"hint": "Gelderland",
+"lat": 52.22,
+"lon": 5.48611,
+"woonplaats": "Nijkerk",
+"gemeente": "Nijkerk",
+"kind": "town"
+},
+{
+"name": "Barneveld",
+"hint": "Gelderland",
+"lat": 52.14,
+"lon": 5.58472,
+"woonplaats": "Barneveld",
+"gemeente": "Barneveld",
+"kind": "town"
+},
+{
+"name": "Putten",
+"hint": "Gelderland",
+"lat": 52.25917,
+"lon": 5.60694,
+"woonplaats": "Putten",
+"gemeente": "Putten",
+"kind": "town"
+},
+{
+"name": "Spakenburg",
+"hint": "Utrecht",
+"lat": 52.25,
+"lon": 5.36667,
+"woonplaats": "Bunschoten-Spakenburg",
+"gemeente": "Bunschoten",
+"kind": "town"
+},
+{
+"name": "Ermelo",
+"hint": "Gelderland",
+"lat": 52.29833,
+"lon": 5.62222,
+"woonplaats": "Ermelo",
+"gemeente": "Ermelo",
+"kind": "town"
+},
+{
+"name": "Dalfsen",
+"hint": "Overijssel",
+"lat": 52.51167,
+"lon": 6.25694,
+"woonplaats": "Dalfsen",
+"gemeente": "Dalfsen",
+"kind": "town"
+},
+{
+"name": "Ommen",
+"hint": "Overijssel",
+"lat": 52.52083,
+"lon": 6.42083,
+"woonplaats": "Ommen",
+"gemeente": "Ommen",
+"kind": "town"
+},
+{
+"name": "Nunspeet",
+"hint": "Gelderland",
+"lat": 52.37917,
+"lon": 5.78611,
+"woonplaats": "Nunspeet",
+"gemeente": "Nunspeet",
+"kind": "town"
+},
+{
+"name": "Heerde",
+"hint": "Gelderland",
+"lat": 52.38723,
+"lon": 6.04016,
+"woonplaats": "Heerde",
+"gemeente": "Heerde",
+"kind": "town"
+},
+{
+"name": "Epe",
+"hint": "Gelderland",
+"lat": 52.3475,
+"lon": 5.98333,
+"woonplaats": "Epe",
+"gemeente": "Epe",
+"kind": "town"
+},
+{
+"name": "Coevorden",
+"hint": "Drenthe",
+"lat": 52.66103,
+"lon": 6.74046,
+"woonplaats": "Coevorden",
+"gemeente": "Coevorden",
+"kind": "town"
+},
+{
+"name": "Oldenzaal",
+"hint": "Overijssel",
+"lat": 52.31333,
+"lon": 6.92917,
+"woonplaats": "Oldenzaal",
+"gemeente": "Oldenzaal",
+"kind": "town"
+},
+{
+"name": "Raalte",
+"hint": "Overijssel",
+"lat": 52.38583,
+"lon": 6.275,
+"woonplaats": "Raalte",
+"gemeente": "Raalte",
+"kind": "town"
+},
+{
+"name": "Hardenberg",
+"hint": "Overijssel",
+"lat": 52.57583,
+"lon": 6.61944,
+"woonplaats": "Hardenberg",
+"gemeente": "Hardenberg",
+"kind": "town"
+},
+{
+"name": "Lochem",
+"hint": "Gelderland",
+"lat": 52.15917,
+"lon": 6.41111,
+"woonplaats": "Lochem",
+"gemeente": "Lochem",
+"kind": "town"
+},
+{
+"name": "Haaksbergen",
+"hint": "Overijssel",
+"lat": 52.15667,
+"lon": 6.73889,
+"woonplaats": "Haaksbergen",
+"gemeente": "Haaksbergen",
+"kind": "town"
+},
+{
+"name": "Lichtenvoorde",
+"hint": "Gelderland",
+"lat": 51.98667,
+"lon": 6.56667,
+"woonplaats": "Lichtenvoorde",
+"gemeente": "Oost Gelre",
+"kind": "town"
+},
+{
+"name": "Zevenaar",
+"hint": "Gelderland",
+"lat": 51.93,
+"lon": 6.07083,
+"woonplaats": "Zevenaar",
+"gemeente": "Zevenaar",
+"kind": "town"
+},
+{
+"name": "Aalten",
+"hint": "Gelderland",
+"lat": 51.925,
+"lon": 6.58056,
+"woonplaats": "Aalten",
+"gemeente": "Aalten",
+"kind": "town"
+},
+{
+"name": "Wijchen",
+"hint": "Gelderland",
+"lat": 51.80917,
+"lon": 5.725,
+"woonplaats": "Wijchen",
+"gemeente": "Wijchen",
+"kind": "town"
+},
+{
+"name": "Boxmeer",
+"hint": "Noord-Brabant",
+"lat": 51.64667,
+"lon": 5.94722,
+"woonplaats": "Boxmeer",
+"gemeente": "Land van Cuijk",
+"kind": "town"
+},
+{
+"name": "Duiven",
+"hint": "Gelderland",
+"lat": 51.94667,
+"lon": 6.01389,
+"woonplaats": "Duiven",
+"gemeente": "Duiven",
+"kind": "town"
+},
+{
+"name": "Elst",
+"hint": "Gelderland",
+"lat": 51.91917,
+"lon": 5.84167,
+"woonplaats": "Elst",
+"gemeente": "Overbetuwe",
+"kind": "town"
+},
+{
+"name": "Cuijk",
+"hint": "Noord-Brabant",
+"lat": 51.73083,
+"lon": 5.87917,
+"woonplaats": "Cuijk",
+"gemeente": "Land van Cuijk",
+"kind": "town"
+},
+{
+"name": "Grave",
+"hint": "Noord-Brabant",
+"lat": 51.75902,
+"lon": 5.73882,
+"woonplaats": "Grave",
+"gemeente": "Land van Cuijk",
+"kind": "town"
+},
+{
+"name": "Gennep",
+"hint": "Limburg",
+"lat": 51.69833,
+"lon": 5.97361,
+"woonplaats": "Gennep",
+"gemeente": "Gennep",
+"kind": "town"
+},
+{
+"name": "Schijndel",
+"hint": "Noord-Brabant",
+"lat": 51.6225,
+"lon": 5.43194,
+"woonplaats": "Schijndel",
+"gemeente": "Meierijstad",
+"kind": "town"
+},
+{
+"name": "Boxtel",
+"hint": "Noord-Brabant",
+"lat": 51.59083,
+"lon": 5.32917,
+"woonplaats": "Boxtel",
+"gemeente": "Boxtel",
+"kind": "town"
+},
+{
+"name": "Uden",
+"hint": "Noord-Brabant",
+"lat": 51.66083,
+"lon": 5.61944,
+"woonplaats": "Uden",
+"gemeente": "Maashorst",
+"kind": "town"
+},
+{
+"name": "Veghel",
+"hint": "Noord-Brabant",
+"lat": 51.61667,
+"lon": 5.54861,
+"woonplaats": "Veghel",
+"gemeente": "Meierijstad",
+"kind": "town"
+},
+{
+"name": "Vught",
+"hint": "Noord-Brabant",
+"lat": 51.65333,
+"lon": 5.2875,
+"woonplaats": "Vught",
+"gemeente": "Vught",
+"kind": "town"
+},
+{
+"name": "Oisterwijk",
+"hint": "Noord-Brabant",
+"lat": 51.57917,
+"lon": 5.18889,
+"woonplaats": "Oisterwijk",
+"gemeente": "Oisterwijk",
+"kind": "town"
+},
+{
+"name": "Dongen",
+"hint": "Noord-Brabant",
+"lat": 51.62667,
+"lon": 4.93889,
+"woonplaats": "Dongen",
+"gemeente": "Dongen",
+"kind": "town"
+},
+{
+"name": "Waalwijk",
+"hint": "Noord-Brabant",
+"lat": 51.6825,
+"lon": 5.07083,
+"woonplaats": "Waalwijk",
+"gemeente": "Waalwijk",
+"kind": "town"
+},
+{
+"name": "Oosterhout",
+"hint": "Noord-Brabant",
+"lat": 51.645,
+"lon": 4.85972,
+"woonplaats": "Oosterhout",
+"gemeente": "Oosterhout",
+"kind": "town"
+},
+{
+"name": "Zundert",
+"hint": "Noord-Brabant",
+"lat": 51.47167,
+"lon": 4.65556,
+"woonplaats": "Zundert",
+"gemeente": "Zundert",
+"kind": "town"
+},
+{
+"name": "Steenbergen",
+"hint": "Noord-Brabant",
+"lat": 51.58417,
+"lon": 4.31944,
+"woonplaats": "Steenbergen",
+"gemeente": "Steenbergen",
+"kind": "town"
+},
+{
+"name": "Valkenswaard",
+"hint": "Noord-Brabant",
+"lat": 51.35083,
+"lon": 5.45972,
+"woonplaats": "Valkenswaard",
+"gemeente": "Valkenswaard",
+"kind": "town"
+},
+{
+"name": "Best",
+"hint": "Noord-Brabant",
+"lat": 51.5075,
+"lon": 5.39028,
+"woonplaats": "Best",
+"gemeente": "Best",
+"kind": "town"
+},
+{
+"name": "Nuenen",
+"hint": "Noord-Brabant",
+"lat": 51.47,
+"lon": 5.55278,
+"woonplaats": "Nuenen",
+"gemeente": "Nuenen, Gerwen en Nederwetten",
+"kind": "town"
+},
+{
+"name": "Geldrop",
+"hint": "Noord-Brabant",
+"lat": 51.42167,
+"lon": 5.55972,
+"woonplaats": "Geldrop",
+"gemeente": "Geldrop-Mierlo",
+"kind": "town"
+},
+{
+"name": "Asten",
+"hint": "Noord-Brabant",
+"lat": 51.40417,
+"lon": 5.74861,
+"woonplaats": "Asten",
+"gemeente": "Asten",
+"kind": "town"
+},
+{
+"name": "Veldhoven",
+"hint": "Noord-Brabant",
+"lat": 51.41833,
+"lon": 5.40278,
+"woonplaats": "Veldhoven",
+"gemeente": "Veldhoven",
+"kind": "town"
+},
+{
+"name": "Someren",
+"hint": "Noord-Brabant",
+"lat": 51.385,
+"lon": 5.71111,
+"woonplaats": "Someren",
+"gemeente": "Someren",
+"kind": "town"
+},
+{
+"name": "Tegelen",
+"hint": "Limburg",
+"lat": 51.34417,
+"lon": 6.13611,
+"woonplaats": "Tegelen",
+"gemeente": "Venlo",
+"kind": "town"
+},
+{
+"name": "Geleen",
+"hint": "Limburg",
+"lat": 50.97417,
+"lon": 5.82917,
+"woonplaats": "Geleen",
+"gemeente": "Sittard-Geleen",
+"kind": "town"
+},
+{
+"name": "Brunssum",
+"hint": "Limburg",
+"lat": 50.94667,
+"lon": 5.97083,
+"woonplaats": "Brunssum",
+"gemeente": "Brunssum",
+"kind": "town"
+},
+{
+"name": "Panningen",
+"hint": "Limburg",
+"lat": 51.32667,
+"lon": 5.97917,
+"woonplaats": "Panningen",
+"gemeente": "Peel en Maas",
+"kind": "town"
+},
+{
+"name": "Stein",
+"hint": "Limburg",
+"lat": 50.96917,
+"lon": 5.76667,
+"woonplaats": "Stein",
+"gemeente": "Stein",
+"kind": "town"
+},
+{
+"name": "Kerkrade",
+"hint": "Limburg",
+"lat": 50.86583,
+"lon": 6.0625,
+"woonplaats": "Kerkrade",
+"gemeente": "Kerkrade",
+"kind": "town"
+},
+{
+"name": "Gulpen",
+"hint": "Limburg",
+"lat": 50.81583,
+"lon": 5.88889,
+"woonplaats": "Gulpen",
+"gemeente": "Gulpen-Wittem",
+"kind": "town"
+},
+{
+"name": "Meerssen",
+"hint": "Limburg",
+"lat": 50.8875,
+"lon": 5.75,
+"woonplaats": "Meerssen",
+"gemeente": "Meerssen",
+"kind": "town"
+},
+{
+"name": "Beek",
+"hint": "Limburg",
+"lat": 50.94083,
+"lon": 5.79722,
+"woonplaats": "Beek",
+"gemeente": "Beek",
+"kind": "town"
+},
+{
+"name": "Eijsden",
+"hint": "Limburg",
+"lat": 50.78,
+"lon": 5.7177,
+"woonplaats": "Eijsden",
+"gemeente": "Eijsden-Margraten",
+"kind": "town"
+},
+{
+"name": "Hoogezand",
+"hint": "Groningen",
+"lat": 53.16167,
+"lon": 6.76111,
+"woonplaats": "Hoogezand",
+"gemeente": "Midden-Groningen",
+"kind": "town"
+},
+{
+"name": "Leek",
+"hint": "Groningen",
+"lat": 53.1625,
+"lon": 6.37639,
+"woonplaats": "Leek",
+"gemeente": "Westerkwartier",
+"kind": "town"
+},
+{
+"name": "Zuidhorn",
+"hint": "Groningen",
+"lat": 53.24667,
+"lon": 6.40278,
+"woonplaats": "Zuidhorn",
+"gemeente": "Westerkwartier",
+"kind": "town"
+},
+{
+"name": "Ter Apel",
+"hint": "Groningen",
+"lat": 52.87667,
+"lon": 7.05972,
+"woonplaats": "Ter Apel",
+"gemeente": "Westerwolde",
+"kind": "town"
+},
+{
+"name": "Stadskanaal",
+"hint": "Groningen",
+"lat": 52.98947,
+"lon": 6.9504,
+"woonplaats": "Stadskanaal",
+"gemeente": "Stadskanaal",
+"kind": "town"
+},
+{
+"name": "Uithuizen",
+"hint": "Groningen",
+"lat": 53.4075,
+"lon": 6.67083,
+"woonplaats": "Uithuizen",
+"gemeente": "Het Hogeland",
+"kind": "town"
+},
+{
+"name": "Roden",
+"hint": "Drenthe",
+"lat": 53.1375,
+"lon": 6.42083,
+"woonplaats": "Roden",
+"gemeente": "Noordenveld",
+"kind": "town"
+},
+{
+"name": "Winsum",
+"hint": "Groningen",
+"lat": 53.33,
+"lon": 6.52083,
+"woonplaats": "Winsum",
+"gemeente": "Het Hogeland",
+"kind": "town"
+},
+{
+"name": "Zuidlaren",
+"hint": "Drenthe",
+"lat": 53.09417,
+"lon": 6.68194,
+"woonplaats": "Zuidlaren",
+"gemeente": "Tynaarlo",
+"kind": "town"
+},
+{
+"name": "Beilen",
+"hint": "Drenthe",
+"lat": 52.86333,
+"lon": 6.51389,
+"woonplaats": "Beilen",
+"gemeente": "Midden-Drenthe",
+"kind": "town"
+},
+{
+"name": "Wolvega",
+"hint": "Fryslân",
+"lat": 52.87545,
+"lon": 5.99691,
+"woonplaats": "Wolvega",
+"gemeente": "Weststellingwerf",
+"kind": "town"
+},
+{
+"name": "Westerbork",
+"hint": "Drenthe",
+"lat": 52.85,
+"lon": 6.60833,
+"woonplaats": "Westerbork",
+"gemeente": "Midden-Drenthe",
+"kind": "town"
+},
+{
+"name": "Vollenhove",
+"hint": "Overijssel",
+"lat": 52.68083,
+"lon": 5.95417,
+"woonplaats": "Vollenhove",
+"gemeente": "Steenwijkerland",
+"kind": "town"
+},
+{
+"name": "Steenwijk",
+"hint": "Overijssel",
+"lat": 52.7875,
+"lon": 6.12083,
+"woonplaats": "Steenwijk",
+"gemeente": "Steenwijkerland",
+"kind": "town"
+},
+{
+"name": "Joure",
+"hint": "Fryslân",
+"lat": 52.9657,
+"lon": 5.80301,
+"woonplaats": "Joure",
+"gemeente": "De Fryske Marren",
+"kind": "town"
+},
+{
+"name": "Blokzijl",
+"hint": "Overijssel",
+"lat": 52.72667,
+"lon": 5.96111,
+"woonplaats": "Blokzijl",
+"gemeente": "Steenwijkerland",
+"kind": "town"
+},
+{
+"name": "Bolsward",
+"hint": "Fryslân",
+"lat": 53.06555,
+"lon": 5.53176,
+"woonplaats": "Bolsward",
+"gemeente": "Súdwest-Fryslân",
+"kind": "town"
+},
+{
+"name": "Burgum",
+"hint": "Fryslân",
+"lat": 53.19243,
+"lon": 5.99009,
+"woonplaats": "Burgum",
+"gemeente": "Tytsjerksteradiel",
+"kind": "town"
+},
+{
+"name": "Kollum",
+"hint": "Fryslân",
+"lat": 53.27695,
+"lon": 6.15293,
+"woonplaats": "Kollum",
+"gemeente": "Noardeast-Fryslân",
+"kind": "town"
+},
+{
+"name": "Makkum",
+"hint": "Fryslân",
+"lat": 53.05458,
+"lon": 5.40231,
+"woonplaats": "Makkum",
+"gemeente": "Súdwest-Fryslân",
+"kind": "town"
+},
+{
+"name": "Yerseke",
+"hint": "Zeeland",
+"lat": 51.4925,
+"lon": 4.05,
+"woonplaats": "Yerseke",
+"gemeente": "Reimerswaal",
+"kind": "town"
+},
+{
+"name": "Brouwershaven",
+"hint": "Zeeland",
+"lat": 51.72667,
+"lon": 3.9125,
+"woonplaats": "Brouwershaven",
+"gemeente": "Schouwen-Duiveland",
+"kind": "town"
+},
+{
+"name": "Arnemuiden",
+"hint": "Zeeland",
+"lat": 51.50167,
+"lon": 3.675,
+"woonplaats": "Arnemuiden",
+"gemeente": "Middelburg",
+"kind": "town"
+},
+{
+"name": "Tholen",
+"hint": "Zeeland",
+"lat": 51.53167,
+"lon": 4.22083,
+"woonplaats": "Tholen",
+"gemeente": "Tholen",
+"kind": "town"
+},
+{
+"name": "Oostburg",
+"hint": "Zeeland",
+"lat": 51.32583,
+"lon": 3.4875,
+"woonplaats": "Oostburg",
+"gemeente": "Sluis",
+"kind": "town"
+},
+{
+"name": "Renesse",
+"hint": "Zeeland",
+"lat": 51.7325,
+"lon": 3.775,
+"woonplaats": "Renesse",
+"gemeente": "Schouwen-Duiveland",
+"kind": "town"
+},
+{
+"name": "Breskens",
+"hint": "Zeeland",
+"lat": 51.39583,
+"lon": 3.55556,
+"woonplaats": "Breskens",
+"gemeente": "Sluis",
+"kind": "town"
+},
+{
+"name": "Axel",
+"hint": "Zeeland",
+"lat": 51.26667,
+"lon": 3.90833,
+"woonplaats": "Axel",
+"gemeente": "Terneuzen",
+"kind": "town"
+},
+{
+"name": "Emmeloord",
+"hint": "Flevoland",
+"lat": 52.71083,
+"lon": 5.74861,
+"woonplaats": "Emmeloord",
+"gemeente": "Noordoostpolder",
+"kind": "town"
+},
+{
+"name": "Dronten",
+"hint": "Flevoland",
+"lat": 52.525,
+"lon": 5.71806,
+"woonplaats": "Dronten",
+"gemeente": "Dronten",
+"kind": "town"
+},
+{
+"name": "Biddinghuizen",
+"hint": "Flevoland",
+"lat": 52.455,
+"lon": 5.69306,
+"woonplaats": "Biddinghuizen",
+"gemeente": "Dronten",
+"kind": "town"
+},
+{
+"name": "De Koog",
+"hint": "Noord-Holland",
+"lat": 53.0975,
+"lon": 4.76111,
+"woonplaats": "De Koog",
+"gemeente": "Texel",
+"kind": "town"
+},
+{
+"name": "Oudeschild",
+"hint": "Noord-Holland",
+"lat": 53.03917,
+"lon": 4.84722,
+"woonplaats": "Oudeschild",
+"gemeente": "Texel",
+"kind": "town"
+},
+{
+"name": "Zeewolde",
+"hint": "Flevoland",
+"lat": 52.33,
+"lon": 5.54167,
+"woonplaats": "Zeewolde",
+"gemeente": "Zeewolde",
+"kind": "town"
+},
+{
+"name": "Hollum",
+"hint": "Fryslân",
+"lat": 53.4394,
+"lon": 5.63805,
+"woonplaats": "Hollum",
+"gemeente": "Ameland",
+"kind": "town"
+},
+{
+"name": "Apeldoorn",
+"hint": "Gelderland",
+"lat": 52.21,
+"lon": 5.96944,
+"woonplaats": "Apeldoorn",
+"gemeente": "Apeldoorn",
+"kind": "town"
+},
+{
+"name": "Noordwijkerhout",
+"hint": "Zuid-Holland",
+"lat": 52.26167,
+"lon": 4.49306,
+"woonplaats": "Noordwijkerhout",
+"gemeente": "Noordwijk",
+"kind": "town"
+},
+{
+"name": "Hoek van Holland",
+"hint": "Zuid-Holland",
+"lat": 51.9775,
+"lon": 4.13333,
+"woonplaats": "Hoek van Holland",
+"gemeente": "Rotterdam",
+"kind": "town"
+},
+{
+"name": "Lisse",
+"hint": "Zuid-Holland",
+"lat": 52.26,
+"lon": 4.55694,
+"woonplaats": "Lisse",
+"gemeente": "Lisse",
+"kind": "town"
+},
+{
+"name": "Breukelen",
+"hint": "Utrecht",
+"lat": 52.17417,
+"lon": 5.00139,
+"woonplaats": "Breukelen",
+"gemeente": "Stichtse Vecht",
+"kind": "town"
+},
+{
+"name": "Uithoorn",
+"hint": "Noord-Holland",
+"lat": 52.2375,
+"lon": 4.82639,
+"woonplaats": "Uithoorn",
+"gemeente": "Uithoorn",
+"kind": "town"
+},
+{
+"name": "Abcoude",
+"hint": "Utrecht",
+"lat": 52.2725,
+"lon": 4.96944,
+"woonplaats": "Abcoude",
+"gemeente": "De Ronde Venen",
+"kind": "town"
+},
+{
+"name": "Gorredijk",
+"hint": "Fryslân",
+"lat": 53.00659,
+"lon": 6.06402,
+"woonplaats": "Gorredijk",
+"gemeente": "Opsterland",
+"kind": "town"
+},
+{
+"name": "Aalsmeer",
+"hint": "Noord-Holland",
+"lat": 52.25917,
+"lon": 4.75972,
+"woonplaats": "Aalsmeer",
+"gemeente": "Aalsmeer",
+"kind": "town"
+},
+{
+"name": "Houten",
+"hint": "Utrecht",
+"lat": 52.02833,
+"lon": 5.16806,
+"woonplaats": "Houten",
+"gemeente": "Houten",
+"kind": "town"
+},
+{
+"name": "Maarssen",
+"hint": "Utrecht",
+"lat": 52.13917,
+"lon": 5.04167,
+"woonplaats": "Maarssen",
+"gemeente": "Stichtse Vecht",
+"kind": "town"
+},
+{
+"name": "Den Ham",
+"hint": "Overijssel",
+"lat": 52.46583,
+"lon": 6.49583,
+"woonplaats": "Den Ham",
+"gemeente": "Twenterand",
+"kind": "town"
+},
+{
+"name": "Vianen",
+"hint": "Utrecht",
+"lat": 51.9925,
+"lon": 5.09167,
+"woonplaats": "Vianen",
+"gemeente": "Vijfheerenlanden",
+"kind": "town"
+},
+{
+"name": "IJsselstein",
+"hint": "Utrecht",
+"lat": 52.02,
+"lon": 5.04306,
+"woonplaats": "IJsselstein",
+"gemeente": "IJsselstein",
+"kind": "town"
+},
+{
+"name": "Brummen",
+"hint": "Gelderland",
+"lat": 52.09,
+"lon": 6.15556,
+"woonplaats": "Brummen",
+"gemeente": "Brummen",
+"kind": "town"
+},
+{
+"name": "Bunnik",
+"hint": "Utrecht",
+"lat": 52.06667,
+"lon": 5.19861,
+"woonplaats": "Bunnik",
+"gemeente": "Bunnik",
+"kind": "town"
+},
+{
+"name": "Doorn",
+"hint": "Utrecht",
+"lat": 52.03343,
+"lon": 5.34571,
+"woonplaats": "Doorn",
+"gemeente": "Utrechtse Heuvelrug",
+"kind": "town"
+},
+{
+"name": "Rhenen",
+"hint": "Utrecht",
+"lat": 51.95917,
+"lon": 5.56806,
+"woonplaats": "Rhenen",
+"gemeente": "Rhenen",
+"kind": "town"
+},
+{
+"name": "Wijk bij Duurstede",
+"hint": "Utrecht",
+"lat": 51.97417,
+"lon": 5.34167,
+"woonplaats": "Wijk bij Duurstede",
+"gemeente": "Wijk bij Duurstede",
+"kind": "town"
+},
+{
+"name": "Dieren",
+"hint": "Gelderland",
+"lat": 52.0525,
+"lon": 6.1,
+"woonplaats": "Dieren",
+"gemeente": "Rheden",
+"kind": "town"
+},
+{
+"name": "Doesburg",
+"hint": "Gelderland",
+"lat": 52.0125,
+"lon": 6.13889,
+"woonplaats": "Doesburg",
+"gemeente": "Doesburg",
+"kind": "town"
+},
+{
+"name": "Oosterbeek",
+"hint": "Gelderland",
+"lat": 51.98583,
+"lon": 5.84583,
+"woonplaats": "Oosterbeek",
+"gemeente": "Renkum",
+"kind": "town"
+},
+{
+"name": "Velp",
+"hint": "Gelderland",
+"lat": 51.995,
+"lon": 5.97361,
+"woonplaats": "Velp",
+"gemeente": "Rheden",
+"kind": "town"
+},
+{
+"name": "Renkum",
+"hint": "Gelderland",
+"lat": 51.97667,
+"lon": 5.73333,
+"woonplaats": "Renkum",
+"gemeente": "Renkum",
+"kind": "town"
+},
+{
+"name": "Goor",
+"hint": "Overijssel",
+"lat": 52.23333,
+"lon": 6.58611,
+"woonplaats": "Goor",
+"gemeente": "Hof van Twente",
+"kind": "town"
+},
+{
+"name": "Borne",
+"hint": "Overijssel",
+"lat": 52.30136,
+"lon": 6.7482,
+"woonplaats": "Borne",
+"gemeente": "Borne",
+"kind": "town"
+},
+{
+"name": "Terborg",
+"hint": "Gelderland",
+"lat": 51.92,
+"lon": 6.35417,
+"woonplaats": "Terborg",
+"gemeente": "Oude IJsselstreek",
+"kind": "town"
+},
+{
+"name": "Delden",
+"hint": "Overijssel",
+"lat": 52.26,
+"lon": 6.71111,
+"woonplaats": "Delden",
+"gemeente": "Hof van Twente",
+"kind": "town"
+},
+{
+"name": "Tubbergen",
+"hint": "Overijssel",
+"lat": 52.4075,
+"lon": 6.78472,
+"woonplaats": "Tubbergen",
+"gemeente": "Tubbergen",
+"kind": "town"
+},
+{
+"name": "Markelo",
+"hint": "Overijssel",
+"lat": 52.235,
+"lon": 6.49861,
+"woonplaats": "Markelo",
+"gemeente": "Hof van Twente",
+"kind": "town"
+},
+{
+"name": "Elspeet",
+"hint": "Gelderland",
+"lat": 52.29167,
+"lon": 5.78889,
+"woonplaats": "Elspeet",
+"gemeente": "Nunspeet",
+"kind": "town"
+},
+{
+"name": "Hasselt",
+"hint": "Overijssel",
+"lat": 52.59267,
+"lon": 6.09527,
+"woonplaats": "Hasselt",
+"gemeente": "Zwartewaterland",
+"kind": "town"
+},
+{
+"name": "Vriezenveen",
+"hint": "Overijssel",
+"lat": 52.40833,
+"lon": 6.62222,
+"woonplaats": "Vriezenveen",
+"gemeente": "Twenterand",
+"kind": "town"
+},
+{
+"name": "Staphorst",
+"hint": "Overijssel",
+"lat": 52.645,
+"lon": 6.21111,
+"woonplaats": "Staphorst",
+"gemeente": "Staphorst",
+"kind": "town"
+},
+{
+"name": "Korenmarkt",
+"hint": "Arnhem",
+"lat": 51.98244,
+"lon": 5.90445,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Schuytgraaf",
+"hint": "Arnhem",
+"lat": 51.95733,
+"lon": 5.84193,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Rijnkade",
+"hint": "Arnhem",
+"lat": 51.9778,
+"lon": 5.90553,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Spijkerkwartier",
+"hint": "Arnhem",
+"lat": 51.98228,
+"lon": 5.91877,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Presikhaaf",
+"hint": "Arnhem",
+"lat": 51.98083,
+"lon": 5.96511,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Klarendal",
+"hint": "Arnhem",
+"lat": 51.98983,
+"lon": 5.92228,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Agnietenstraat",
+"hint": "Arnhem",
+"lat": 51.98884,
+"lon": 5.91908,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Sonsbeekweg",
+"hint": "Arnhem",
+"lat": 51.98681,
+"lon": 5.90615,
+"woonplaats": "Arnhem",
+"gemeente": "Arnhem",
+"kind": "local"
+},
+{
+"name": "Rapenburg",
+"hint": "Leiden",
+"lat": 52.15746,
+"lon": 4.48588,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Pelikaanstraat",
+"hint": "Leiden",
+"lat": 52.16112,
+"lon": 4.49728,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Stevenshof",
+"hint": "Leiden",
+"lat": 52.15098,
+"lon": 4.44917,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Breestraat",
+"hint": "Leiden",
+"lat": 52.1588,
+"lon": 4.48958,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Merenwijk",
+"hint": "Leiden",
+"lat": 52.17765,
+"lon": 4.50658,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Haarlemmerstraat",
+"hint": "Leiden",
+"lat": 52.16021,
+"lon": 4.49268,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Pieterskerkhof",
+"hint": "Leiden",
+"lat": 52.15792,
+"lon": 4.48753,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Nieuwe Rijn",
+"hint": "Leiden",
+"lat": 52.15639,
+"lon": 4.49558,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Hooigracht",
+"hint": "Leiden",
+"lat": 52.15838,
+"lon": 4.49603,
+"woonplaats": "Leiden",
+"gemeente": "Leiden",
+"kind": "local"
+},
+{
+"name": "Leidseplein",
+"hint": "Amsterdam",
+"lat": 52.36358,
+"lon": 4.88172,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Jordaan",
+"hint": "Amsterdam",
+"lat": 52.37481,
+"lon": 4.88078,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "De Pijp",
+"hint": "Amsterdam",
+"lat": 52.35605,
+"lon": 4.89464,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "IJburg",
+"hint": "Amsterdam",
+"lat": 52.35398,
+"lon": 5.01455,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "NDSM-plein",
+"hint": "Amsterdam",
+"lat": 52.4001,
+"lon": 4.89373,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Damrak",
+"hint": "Amsterdam",
+"lat": 52.37513,
+"lon": 4.89581,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Museumplein",
+"hint": "Amsterdam",
+"lat": 52.35678,
+"lon": 4.88243,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Plantage",
+"hint": "Amsterdam",
+"lat": 52.36636,
+"lon": 4.91396,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Vondelpark",
+"hint": "Amsterdam",
+"lat": 52.35939,
+"lon": 4.87062,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Zeedijk",
+"hint": "Amsterdam",
+"lat": 52.37471,
+"lon": 4.90079,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Rembrandtplein",
+"hint": "Amsterdam",
+"lat": 52.36581,
+"lon": 4.89671,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Oostelijke Eilanden",
+"hint": "Amsterdam",
+"lat": 52.37086,
+"lon": 4.92196,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Nieuwmarkt",
+"hint": "Amsterdam",
+"lat": 52.37244,
+"lon": 4.90069,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Spui",
+"hint": "Amsterdam",
+"lat": 52.36875,
+"lon": 4.88996,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Bijlmermuseum",
+"hint": "Amsterdam",
+"lat": 52.31839,
+"lon": 4.97666,
+"woonplaats": "Amsterdam",
+"gemeente": "Amsterdam",
+"kind": "local"
+},
+{
+"name": "Kralingen",
+"hint": "Rotterdam",
+"lat": 51.92718,
+"lon": 4.51565,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Kop van Zuid",
+"hint": "Rotterdam",
+"lat": 51.90639,
+"lon": 4.48886,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Delfshaven",
+"hint": "Rotterdam",
+"lat": 51.91242,
+"lon": 4.44553,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Coolsingel",
+"hint": "Rotterdam",
+"lat": 51.92078,
+"lon": 4.47956,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Hillegersberg",
+"hint": "Rotterdam",
+"lat": 51.95762,
+"lon": 4.4874,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Katendrecht",
+"hint": "Rotterdam",
+"lat": 51.90042,
+"lon": 4.48276,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Lijnbaan",
+"hint": "Rotterdam",
+"lat": 51.92083,
+"lon": 4.47682,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Witte de Withstraat",
+"hint": "Rotterdam",
+"lat": 51.9157,
+"lon": 4.4775,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Blijdorp",
+"hint": "Rotterdam",
+"lat": 51.93044,
+"lon": 4.45622,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Feijenoord",
+"hint": "Rotterdam",
+"lat": 51.91001,
+"lon": 4.51021,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Hoogstraat",
+"hint": "Rotterdam",
+"lat": 51.92161,
+"lon": 4.48914,
+"woonplaats": "Rotterdam",
+"gemeente": "Rotterdam",
+"kind": "local"
+},
+{
+"name": "Statenkwartier",
+"hint": "Den Haag",
+"lat": 52.09404,
+"lon": 4.27514,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Zeeheldenkwartier",
+"hint": "Den Haag",
+"lat": 52.08242,
+"lon": 4.29627,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Lange Voorhout",
+"hint": "Den Haag",
+"lat": 52.08253,
+"lon": 4.31244,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Plein",
+"hint": "Den Haag",
+"lat": 52.07973,
+"lon": 4.31521,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Loosduinen",
+"hint": "Den Haag",
+"lat": 52.05169,
+"lon": 4.24756,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Ypenburg",
+"hint": "Den Haag",
+"lat": 52.04174,
+"lon": 4.37334,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Grote Marktstraat",
+"hint": "Den Haag",
+"lat": 52.07664,
+"lon": 4.31226,
+"woonplaats": "'s-Gravenhage",
+"gemeente": "'s-Gravenhage",
+"kind": "local"
+},
+{
+"name": "Lombok",
+"hint": "Utrecht",
+"lat": 52.09166,
+"lon": 5.10318,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Oudegracht",
+"hint": "Utrecht",
+"lat": 52.08971,
+"lon": 5.1211,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Wittevrouwen",
+"hint": "Utrecht",
+"lat": 52.09757,
+"lon": 5.13238,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Leidsche Rijn",
+"hint": "Utrecht",
+"lat": 52.0895,
+"lon": 5.05995,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Neude",
+"hint": "Utrecht",
+"lat": 52.09312,
+"lon": 5.11834,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Overvecht",
+"hint": "Utrecht",
+"lat": 52.12072,
+"lon": 5.10926,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Vredenburg",
+"hint": "Utrecht",
+"lat": 52.0929,
+"lon": 5.11361,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Wilhelminapark",
+"hint": "Utrecht",
+"lat": 52.08669,
+"lon": 5.14167,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Lange Jansstraat",
+"hint": "Utrecht",
+"lat": 52.09352,
+"lon": 5.11964,
+"woonplaats": "Utrecht",
+"gemeente": "Utrecht",
+"kind": "local"
+},
+{
+"name": "Zernikeplein",
+"hint": "Groningen",
+"lat": 53.24047,
+"lon": 6.53305,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Oosterpoort",
+"hint": "Groningen",
+"lat": 53.2116,
+"lon": 6.57729,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Vismarkt",
+"hint": "Groningen",
+"lat": 53.21743,
+"lon": 6.56505,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Schildersbuurt",
+"hint": "Groningen",
+"lat": 53.21728,
+"lon": 6.55085,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Folkingestraat",
+"hint": "Groningen",
+"lat": 53.21564,
+"lon": 6.56478,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Paddepoel",
+"hint": "Groningen",
+"lat": 53.23202,
+"lon": 6.53835,
+"woonplaats": "Groningen",
+"gemeente": "Groningen",
+"kind": "local"
+},
+{
+"name": "Stratumseind",
+"hint": "Eindhoven",
+"lat": 51.43631,
+"lon": 5.48204,
+"woonplaats": "Eindhoven",
+"gemeente": "Eindhoven",
+"kind": "local"
+},
+{
+"name": "18 Septemberplein",
+"hint": "Eindhoven",
+"lat": 51.44122,
+"lon": 5.47728,
+"woonplaats": "Eindhoven",
+"gemeente": "Eindhoven",
+"kind": "local"
+},
+{
+"name": "Strijp-S",
+"hint": "Eindhoven",
+"lat": 51.44663,
+"lon": 5.45772,
+"woonplaats": "Eindhoven",
+"gemeente": "Eindhoven",
+"kind": "local"
+},
+{
+"name": "Woensel-West",
+"hint": "Eindhoven",
+"lat": 51.45535,
+"lon": 5.45619,
+"woonplaats": "Eindhoven",
+"gemeente": "Eindhoven",
+"kind": "local"
+},
+{
+"name": "Bottendaal",
+"hint": "Nijmegen",
+"lat": 51.83826,
+"lon": 5.85582,
+"woonplaats": "Nijmegen",
+"gemeente": "Nijmegen",
+"kind": "local"
+},
+{
+"name": "Waalkade",
+"hint": "Nijmegen",
+"lat": 51.84969,
+"lon": 5.86518,
+"woonplaats": "Nijmegen",
+"gemeente": "Nijmegen",
+"kind": "local"
+},
+{
+"name": "Dukenburg",
+"hint": "Nijmegen",
+"lat": 51.80942,
+"lon": 5.80017,
+"woonplaats": "Nijmegen",
+"gemeente": "Nijmegen",
+"kind": "local"
+},
+{
+"name": "Hertogstraat",
+"hint": "Nijmegen",
+"lat": 51.84478,
+"lon": 5.86844,
+"woonplaats": "Nijmegen",
+"gemeente": "Nijmegen",
+"kind": "local"
+},
+{
+"name": "Lent",
+"hint": "Nijmegen",
+"lat": 51.8645,
+"lon": 5.86206,
+"woonplaats": "Lent",
+"gemeente": "Nijmegen",
+"kind": "local"
+},
+{
+"name": "Markt",
+"hint": "Maastricht",
+"lat": 50.85093,
+"lon": 5.69121,
+"woonplaats": "Maastricht",
+"gemeente": "Maastricht",
+"kind": "local"
+},
+{
+"name": "Wyck",
+"hint": "Maastricht",
+"lat": 50.84714,
+"lon": 5.70145,
+"woonplaats": "Maastricht",
+"gemeente": "Maastricht",
+"kind": "local"
+},
+{
+"name": "Jekerkwartier",
+"hint": "Maastricht",
+"lat": 50.84429,
+"lon": 5.69086,
+"woonplaats": "Maastricht",
+"gemeente": "Maastricht",
+"kind": "local"
+},
+{
+"name": "Onze Lieve Vrouweplein",
+"hint": "Maastricht",
+"lat": 50.84747,
+"lon": 5.69311,
+"woonplaats": "Maastricht",
+"gemeente": "Maastricht",
+"kind": "local"
+},
+{
+"name": "Kleverpark",
+"hint": "Haarlem",
+"lat": 52.3946,
+"lon": 4.62787,
+"woonplaats": "Haarlem",
+"gemeente": "Haarlem",
+"kind": "local"
+},
+{
+"name": "Haarlemmerhout",
+"hint": "Haarlem",
+"lat": 52.36741,
+"lon": 4.62623,
+"woonplaats": "Haarlem",
+"gemeente": "Haarlem",
+"kind": "local"
+},
+{
+"name": "Botermarkt",
+"hint": "Haarlem",
+"lat": 52.37959,
+"lon": 4.63197,
+"woonplaats": "Haarlem",
+"gemeente": "Haarlem",
+"kind": "local"
+},
+{
+"name": "Schalkwijk",
+"hint": "Haarlem",
+"lat": 52.35856,
+"lon": 4.65494,
+"woonplaats": "Haarlem",
+"gemeente": "Haarlem",
+"kind": "local"
+},
+{
+"name": "Tanthof",
+"hint": "Delft",
+"lat": 51.98133,
+"lon": 4.34363,
+"woonplaats": "Delft",
+"gemeente": "Delft",
+"kind": "local"
+},
+{
+"name": "Oude Delft",
+"hint": "Delft",
+"lat": 52.01078,
+"lon": 4.35653,
+"woonplaats": "Delft",
+"gemeente": "Delft",
+"kind": "local"
+},
+{
+"name": "Piushaven",
+"hint": "Tilburg",
+"lat": 51.5526,
+"lon": 5.09473,
+"woonplaats": "Tilburg",
+"gemeente": "Tilburg",
+"kind": "local"
+},
+{
+"name": "Spoorlaan",
+"hint": "Tilburg",
+"lat": 51.55972,
+"lon": 5.0903,
+"woonplaats": "Tilburg",
+"gemeente": "Tilburg",
+"kind": "local"
+},
+{
+"name": "Havermarkt",
+"hint": "Breda",
+"lat": 51.58922,
+"lon": 4.77393,
+"woonplaats": "Breda",
+"gemeente": "Breda",
+"kind": "local"
+},
+{
+"name": "Ginneken",
+"hint": "Breda",
+"lat": 51.56495,
+"lon": 4.78726,
+"woonplaats": "Breda",
+"gemeente": "Breda",
+"kind": "local"
+},
+{
+"name": "Markt",
+"hint": "Den Bosch",
+"lat": 51.68932,
+"lon": 5.30377,
+"woonplaats": "'s-Hertogenbosch",
+"gemeente": "'s-Hertogenbosch",
+"kind": "local"
+},
+{
+"name": "Paleiskwartier",
+"hint": "Den Bosch",
+"lat": 51.68813,
+"lon": 5.28803,
+"woonplaats": "'s-Hertogenbosch",
+"gemeente": "'s-Hertogenbosch",
+"kind": "local"
+},
+{
+"name": "Diezerstraat",
+"hint": "Zwolle",
+"lat": 52.51267,
+"lon": 6.09607,
+"woonplaats": "Zwolle",
+"gemeente": "Zwolle",
+"kind": "local"
+},
+{
+"name": "Stadshagen",
+"hint": "Zwolle",
+"lat": 52.54513,
+"lon": 6.04967,
+"woonplaats": "Zwolle",
+"gemeente": "Zwolle",
+"kind": "local"
+},
+{
+"name": "Roombeek",
+"hint": "Enschede",
+"lat": 52.23148,
+"lon": 6.89584,
+"woonplaats": "Enschede",
+"gemeente": "Enschede",
+"kind": "local"
+},
+{
+"name": "Nieuwestad",
+"hint": "Leeuwarden",
+"lat": 53.20115,
+"lon": 5.79305,
+"woonplaats": "Leeuwarden",
+"gemeente": "Leeuwarden",
+"kind": "local"
+},
+{
+"name": "Bergkerkplein",
+"hint": "Deventer",
+"lat": 52.25238,
+"lon": 6.1633,
+"woonplaats": "Deventer",
+"gemeente": "Deventer",
+"kind": "local"
+},
+{
+"name": "Almere Poort",
+"hint": "Almere",
+"lat": 52.35011,
+"lon": 5.15976,
+"woonplaats": "Almere",
+"gemeente": "Almere",
+"kind": "local"
+},
+{
+"name": "Almere Buiten",
+"hint": "Almere",
+"lat": 52.39482,
+"lon": 5.27722,
+"woonplaats": "Almere",
+"gemeente": "Almere",
+"kind": "local"
+},
+{
+"name": "Almere Haven",
+"hint": "Almere",
+"lat": 52.33366,
+"lon": 5.21587,
+"woonplaats": "Almere",
+"gemeente": "Almere",
+"kind": "local"
+},
+{
+"name": "Bierkade",
+"hint": "Alkmaar",
+"lat": 52.62912,
+"lon": 4.75531,
+"woonplaats": "Alkmaar",
+"gemeente": "Alkmaar",
+"kind": "local"
 }
 ]

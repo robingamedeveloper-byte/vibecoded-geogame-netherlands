@@ -8,6 +8,7 @@ const CONFIG = {
   multipliers: [1, 1, 2, 3, 3],   // 10 x 100 = 1000 max
   distanceMax: 80,                // points for a perfect tap
   distanceScaleKm: 20,            // points = distanceMax * exp(-km / scale)
+  localScaleKm: 3,                // tighter curve for streets/neighbourhoods inside a city (kind: 'local')
   municipalityBonus: 10,
   cityBonus: 10,
   pdok: 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse',
@@ -31,7 +32,14 @@ function hash(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ 
 function pick(list, n, rand) {
   const a = list.slice();
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a.slice(0, n);
+  // at most one target per city in a day (e.g. not Rapenburg and Breestraat together)
+  const out = [], cities = new Set();
+  for (const t of a) {
+    if (cities.has(t.woonplaats)) continue;
+    cities.add(t.woonplaats); out.push(t);
+    if (out.length === n) break;
+  }
+  return out;
 }
 function haversineKm(a, b) {
   const R = 6371, r = Math.PI / 180;
@@ -84,7 +92,8 @@ async function whereIs(lat, lon) {
 // ---------- scoring ----------
 function scoreRound(target, guess, where) {
   const km = haversineKm(target, guess);
-  const dist = Math.round(CONFIG.distanceMax * Math.exp(-km / CONFIG.distanceScaleKm));
+  const scale = target.kind === 'local' ? CONFIG.localScaleKm : CONFIG.distanceScaleKm;
+  const dist = Math.round(CONFIG.distanceMax * Math.exp(-km / scale));
   const munOk = !!where.gemeente && norm(where.gemeente) === norm(target.gemeente);
   const cityOk = !!where.woonplaats && norm(where.woonplaats) === norm(target.woonplaats);
   const base = dist + (munOk ? CONFIG.municipalityBonus : 0) + (cityOk ? CONFIG.cityBonus : 0);
@@ -94,7 +103,7 @@ function scoreRound(target, guess, where) {
 // ---------- map ----------
 function initMap() {
   map = L.map('map', {
-    center: [52.2, 5.3], zoom: 7, minZoom: 7, maxZoom: 13, zoomControl: false, preferCanvas: true,
+    center: [52.2, 5.3], zoom: 7, minZoom: 7, maxZoom: 15, zoomControl: false, preferCanvas: true,
     maxBounds: [[50.2, 2.6], [54.0, 7.9]], maxBoundsViscosity: 0.8, attributionControl: true,
   });
   L.control.zoom({ position: 'bottomright' }).addTo(map);
@@ -179,7 +188,7 @@ async function confirmGuess() {
   const answer = L.marker([t.lat, t.lon], { icon: pinIcon('answer'), interactive: false }).addTo(map);
   const line = L.polyline([[guess.lat, guess.lon], [t.lat, t.lon]], { color: '#1b1f2a', weight: 2, dashArray: '6 6' }).addTo(map);
   state.layers.push(answer, line);
-  map.fitBounds(line.getBounds(), { padding: [80, 80], maxZoom: 11, paddingBottomRight: [80, 260] });
+  map.fitBounds(line.getBounds(), { padding: [80, 80], maxZoom: 14, paddingBottomRight: [80, 260] });
 
   c.classList.add('hidden');
   $('rPts').textContent = points;
