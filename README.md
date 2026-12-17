@@ -2,11 +2,10 @@
 
 A MapTap-style daily geography game for the Netherlands. You get five places a day and tap where you think each one is.
 
-Each round is scored on three things:
+Scoring copies MapTap's rules, scaled from the globe down to the Netherlands:
 
-- **Distance**: up to 80 points, decaying as `80 · e^(−km / 20)`, or `80 · e^(−km / 3)` for streets and neighbourhoods inside a city
-- **Right municipality (gemeente)**: +10
-- **Right city or village (woonplaats)**: +10
+- **Distance** gives up to 100 points: `100 · e^(−3.5 · km / 300)`, with a full 100 within 2 km and 0 beyond 300 km. That's 94 at 5 km, 89 at 10 km and 56 at 50 km. Streets and neighbourhoods inside a city use a tighter version: full marks within 500 m, 0 beyond 40 km.
+- **Right city (woonplaats)** lifts a bad tap to at least 25, and **right municipality (gemeente)** to at least 10. Like MapTap's country and continent floors, they use `max(raw, min(floor + raw · (100 − floor) / 100, 80))`, so they never push a round above 80.
 
 Rounds are weighted ×1, ×1, ×2, ×3, ×3, so the maximum is 1000. All of these numbers sit in `CONFIG` at the top of `app.js`.
 
@@ -31,7 +30,7 @@ Add an entry to `data/targets.json`:
  "woonplaats": "Giethoorn", "gemeente": "Steenwijkerland", "kind": "place"}
 ```
 
-`kind` is `place` (landmarks, famous towns), `town`, or `local` (a street, square or neighbourhood inside a city; the hint shows the city and the tighter distance curve applies). A day never contains two targets from the same woonplaats.
+`kind` is `place` (landmarks, famous towns), `town`, or `local` (a street, square or neighbourhood inside a city; the hint shows the city and the tighter `localCurve` applies). A day never contains two targets from the same woonplaats.
 
 For a street or neighbourhood, PDOK's search gives you the coordinates directly:
 

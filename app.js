@@ -6,11 +6,15 @@
 const CONFIG = {
   rounds: 5,
   multipliers: [1, 1, 2, 3, 3],   // 10 x 100 = 1000 max
-  distanceMax: 80,                // points for a perfect tap
-  distanceScaleKm: 20,            // points = distanceMax * exp(-km / scale)
-  localScaleKm: 3,                // tighter curve for streets/neighbourhoods inside a city (kind: 'local')
-  municipalityBonus: 10,
-  cityBonus: 10,
+  // Distance curve copied from MapTap: 100 * e^(-3.5 * km / zeroKm), full marks inside fullKm.
+  // MapTap uses fullKm 22 / zeroKm 16,250 for the globe; here it's scaled to the Netherlands (~300 km across).
+  curve:      { fullKm: 2,   zeroKm: 300 },  // towns and landmarks
+  localCurve: { fullKm: 0.5, zeroKm: 40 },   // streets and neighbourhoods inside a city (kind: 'local')
+  // MapTap's country/continent floors, mapped to city/municipality: a right guess lifts a bad tap
+  // to at least this many points, but can never push a round above floorCap.
+  cityFloor: 25,
+  municipalityFloor: 10,
+  floorCap: 80,
   pdok: 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse',
   // Keyless OpenStreetMap vector tiles. All labels are stripped before the map is drawn.
   mapStyle: 'https://tiles.openfreemap.org/styles/liberty',
@@ -92,12 +96,15 @@ async function whereIs(lat, lon) {
 // ---------- scoring ----------
 function scoreRound(target, guess, where) {
   const km = haversineKm(target, guess);
-  const scale = target.kind === 'local' ? CONFIG.localScaleKm : CONFIG.distanceScaleKm;
-  const dist = Math.round(CONFIG.distanceMax * Math.exp(-km / scale));
+  const c = target.kind === 'local' ? CONFIG.localCurve : CONFIG.curve;
+  const raw = km <= c.fullKm ? 100 : km >= c.zeroKm ? 0 : 100 * Math.exp(-3.5 * km / c.zeroKm);
   const munOk = !!where.gemeente && norm(where.gemeente) === norm(target.gemeente);
   const cityOk = !!where.woonplaats && norm(where.woonplaats) === norm(target.woonplaats);
-  const base = dist + (munOk ? CONFIG.municipalityBonus : 0) + (cityOk ? CONFIG.cityBonus : 0);
-  return { km, dist, munOk, cityOk, base };
+  const floor = cityOk ? CONFIG.cityFloor : munOk ? CONFIG.municipalityFloor : 0;
+  // MapTap's floor rule: max(raw, min(floor + raw * (100 - floor) / 100, cap))
+  const lifted = floor ? Math.max(raw, Math.min(floor + raw * (100 - floor) / 100, CONFIG.floorCap)) : raw;
+  const dist = Math.round(raw), base = Math.round(lifted);
+  return { km, dist, munOk, cityOk, base, floorUsed: base > dist };
 }
 
 // ---------- map ----------
@@ -193,9 +200,12 @@ async function confirmGuess() {
   c.classList.add('hidden');
   $('rPts').textContent = points;
   $('rMult').textContent = mult > 1 ? `${s.base} × ${mult}` : '';
-  $('rDist').textContent = `${s.km < 1 ? Math.round(s.km * 1000) + ' m' : s.km.toFixed(1) + ' km'} away · ${s.dist} distance pts`;
-  setCheck($('rMun'), s.munOk, `Municipality +${CONFIG.municipalityBonus}`, `Municipality: ${t.gemeente}`);
-  setCheck($('rCity'), s.cityOk, `City +${CONFIG.cityBonus}`, `City: ${t.woonplaats}`);
+  const kmText = s.km < 1 ? Math.round(s.km * 1000) + ' m' : s.km.toFixed(1) + ' km';
+  $('rDist').textContent = s.floorUsed
+    ? `${kmText} away · ${s.dist} pts, lifted to ${s.base} by the ${s.cityOk ? 'city' : 'municipality'}`
+    : `${kmText} away`;
+  setCheck($('rMun'), s.munOk, `Municipality: ${t.gemeente}`, `Municipality: ${t.gemeente}`);
+  setCheck($('rCity'), s.cityOk, `City: ${t.woonplaats}`, `City: ${t.woonplaats}`);
   $('rWhere').textContent = where.live
     ? `You tapped ${where.woonplaats ? 'in ' + where.woonplaats : 'outside any city'}${where.gemeente ? ', gemeente ' + where.gemeente : ''}.`
     : 'City lookup unavailable (offline?): only the municipality was checked, against a bundled map.';
@@ -212,7 +222,7 @@ function finish() {
   clearRoundLayers();
   $('result').classList.add('hidden'); $('bar').classList.add('hidden');
   const total = state.results.reduce((a, r) => a + r.points, 0);
-  const max = CONFIG.multipliers.reduce((a, m) => a + m, 0) * (CONFIG.distanceMax + CONFIG.municipalityBonus + CONFIG.cityBonus);
+  const max = CONFIG.multipliers.reduce((a, m) => a + m, 0) * 100;
   $('eTotal').textContent = total; $('eMax').textContent = max;
   $('eTable').innerHTML = state.results.map(r => `<tr><td>${esc(r.target.name)}<div class="sub">${r.km.toFixed(1)} km ${r.munOk ? '· gemeente ✓' : ''} ${r.cityOk ? '· city ✓' : ''}</div></td><td>${r.points}</td></tr>`).join('');
   // show all rounds on the map
@@ -257,9 +267,10 @@ async function boot() {
 
   const today = amsterdamDate();
   $('today').textContent = new Date(today + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-  $('ruleDist').textContent = CONFIG.distanceMax;
-  $('ruleMun').textContent = CONFIG.municipalityBonus;
-  $('ruleCity').textContent = CONFIG.cityBonus;
+  $('ruleFull').textContent = CONFIG.curve.fullKm;
+  $('ruleTen').textContent = Math.round(100 * Math.exp(-3.5 * 10 / CONFIG.curve.zeroKm));
+  $('ruleMun').textContent = CONFIG.municipalityFloor;
+  $('ruleCity').textContent = CONFIG.cityFloor;
   $('ruleMult').textContent = CONFIG.multipliers.map(m => '×' + m).join(', ');
   const done = store.get('maptapnl:' + today);
   if (done) {
